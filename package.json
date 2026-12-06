@@ -32,7 +32,7 @@
     "jest": "^26.4.2",
     "prettier": "^2.8.3",
     "prettier-plugin-svelte": "^2.9.0",
-    "rollup": "^3.10.1",
+    "rollup": "^3.29.5",
     "rollup-plugin-svelte": "^7.1.0",
     "rollup-plugin-swc3": "^0.8.0",
     "svelte": "^3.55.1",
@@ -48,5 +48,11 @@
     "singleQuote": true,
     "trailingComma": "all",
     "tabWidth": 2
+  },
+  "pnpm": {
+    "overrides": {
+      "lodash@^4": "^4.18.0",
+      "ws@^7": "^7.5.10"
+    }
   }
 }
