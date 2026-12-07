@@ -20,9 +20,9 @@
         }
       },
       "dist": {
-        "url": "https://plugin.blessing.dreamcraft.eu.org/releases/20261120-patch-2/204-for-unexisted-players_0.1.4_php85.zip",
-        "shasum": "307c53a74f300859182e0ad1bbad6a70215c91ba",
-        "sha256": "c1738cfdc3ec7ecba35b9a23e5198dfa1a5397ec7614e4ba50b1bf175df2a48e"
+        "url": "https://plugin.blessing.dreamcraft.eu.org/releases/20261207-patch/204-for-unexisted-players_0.1.4_php85.zip",
+        "shasum": "954a5b07edbd883272ccd1252b05398abb198f1c",
+        "sha256": "d4fc1c031368c39607c05dbe24a17162406690aeb1ca9f857381822590064b08"
       }
     },
     {
@@ -45,9 +45,9 @@
         }
       },
       "dist": {
-        "url": "https://plugin.blessing.dreamcraft.eu.org/releases/20261120-patch-2/authme-integration_2.4.3_php85.zip",
-        "shasum": "e1f0c1cd1674ea78ae9fd1ff22233f5cc825bdd8",
-        "sha256": "af8709f0a69796077788dc716548f000ba33000a20312df500273817b1f2a549"
+        "url": "https://plugin.blessing.dreamcraft.eu.org/releases/20261207-patch/authme-integration_2.4.3_php85.zip",
+        "shasum": "fb0e19aaac40182ab4f19326266be7464ab4c5df",
+        "sha256": "7fd02ff638af11a41a977e51f00531bd4a6d24bed09cd6e3caa066c3eec45848"
       }
     },
     {
@@ -69,9 +69,9 @@
         }
       },
       "dist": {
-        "url": "https://plugin.blessing.dreamcraft.eu.org/releases/20261120-patch-2/batch-import_4.1.2_php85.zip",
-        "shasum": "ad6ac60a57c0431cf5b19d98c7d214a4a2e23a91",
-        "sha256": "f3eff05dad28f36f509884179b4c80e44b8a4a01a9cf2fd5153f53f3935221cd"
+        "url": "https://plugin.blessing.dreamcraft.eu.org/releases/20261207-patch/batch-import_4.1.2_php85.zip",
+        "shasum": "346b17ec50d9bac23d8a9787f0434189f6f109e6",
+        "sha256": "a228d73627c0114c044dccd22fff62c74fd0885ea3a24439580a999a5ff70301"
       }
     },
     {
@@ -94,9 +94,9 @@
         }
       },
       "dist": {
-        "url": "https://plugin.blessing.dreamcraft.eu.org/releases/20261120-patch-2/cdn-real-ip_1.0.1_php85.zip",
-        "shasum": "2b618cda452af2c0eecc475c5d3eea2d895d19ea",
-        "sha256": "3d9bac7615ada44295ec1d64064fe538fdb54e2580e97d14620383158eeb4ede"
+        "url": "https://plugin.blessing.dreamcraft.eu.org/releases/20261207-patch/cdn-real-ip_1.0.1_php85.zip",
+        "shasum": "465013c130f0a0a99559ee53cd5e8f6cda660e98",
+        "sha256": "ff0978e82f1c3f17e8e7414c07f028f2c01ee7021880e29fe1efd42543c202dd"
       }
     },
     {
@@ -125,9 +125,9 @@
         "@types/highlight.js": "^9.12.4"
       },
       "dist": {
-        "url": "https://plugin.blessing.dreamcraft.eu.org/releases/20261120-patch-2/config-generator_3.2.2_php85.zip",
-        "shasum": "8a12066fd653943105dea8168d72da1738cd0b38",
-        "sha256": "773fc7bef79e29a1de9fb7947bcca20f465e8d0cab521c38509ef3a307aa7a85"
+        "url": "https://plugin.blessing.dreamcraft.eu.org/releases/20261207-patch/config-generator_3.2.2_php85.zip",
+        "shasum": "451823f55d210f176e74957aa6fa7d8ffb79f758",
+        "sha256": "0e68d6448fb903a2b70cafe1009fe18d12f6750bd1730591c2ded7e14d3238ab"
       }
     },
     {
@@ -150,9 +150,9 @@
         }
       },
       "dist": {
-        "url": "https://plugin.blessing.dreamcraft.eu.org/releases/20261120-patch-2/daily-luck_1.2.3_php85.zip",
-        "shasum": "8d69192b4fbb5f7d5f856e5546179b59214e0455",
-        "sha256": "3d24f336090f581eb3379e7cde7d5b5ae7ed5e2d75e4ef2930930d9d61699dd4"
+        "url": "https://plugin.blessing.dreamcraft.eu.org/releases/20261207-patch/daily-luck_1.2.3_php85.zip",
+        "shasum": "a1fda0defbe8792427922d661191fcca1367b9f6",
+        "sha256": "05e62332bf6ba552e05fd0d2b0946242b431b0a9f9ab9c6f2f8c3c8b4dc5d9a8"
       }
     },
     {
@@ -174,9 +174,9 @@
         }
       },
       "dist": {
-        "url": "https://plugin.blessing.dreamcraft.eu.org/releases/20261120-patch-2/disable-registration_1.0.3_php85.zip",
-        "shasum": "933c8dae005f497ba0c055790439e2c42e7dd642",
-        "sha256": "81b9430b62fb6f875d337ad137046498063d89e66cbc5484a6ac55a007d70667"
+        "url": "https://plugin.blessing.dreamcraft.eu.org/releases/20261207-patch/disable-registration_1.0.3_php85.zip",
+        "shasum": "15038a7a489088ffc70f60083397730a91015659",
+        "sha256": "e4b19113b651c2044b44596ddd7e9c543d623b73a15f2425b5397f89490bcd17"
       }
     },
     {
@@ -199,9 +199,9 @@
         }
       },
       "dist": {
-        "url": "https://plugin.blessing.dreamcraft.eu.org/releases/20261120-patch-2/embedded-comment_1.0.4_php85.zip",
-        "shasum": "9d627691e8011800ec271f0409a4c04c089dd77c",
-        "sha256": "2164948d928914ce395096326de1555a5fea103e31282f6cc65e89bf882a8db9"
+        "url": "https://plugin.blessing.dreamcraft.eu.org/releases/20261207-patch/embedded-comment_1.0.4_php85.zip",
+        "shasum": "2be8488c2d1256b58ba35c5ed9c1a44a44a6c596",
+        "sha256": "9497949366d60757d8c5484ee46c415ecda92ea06598ae3397e3434d0400e098"
       }
     },
     {
@@ -222,9 +222,9 @@
         }
       },
       "dist": {
-        "url": "https://plugin.blessing.dreamcraft.eu.org/releases/20261120-patch-2/eruda_1.0.1_php85.zip",
-        "shasum": "67f5422bcc7fb3b3046a9b41d5a7b6b1db17b881",
-        "sha256": "e53aa0737b4ef412c2138c778cbed79b0d0ba0d707b8a978e6389f0a303e79de"
+        "url": "https://plugin.blessing.dreamcraft.eu.org/releases/20261207-patch/eruda_1.0.1_php85.zip",
+        "shasum": "dcefbdd17a820e2a23fa2ce63b790da48192220e",
+        "sha256": "10b73a3c79539221967ba80d7b8c4e6135d2ae23a4f50f63fcbbbf0229cfb7b3"
       }
     },
     {
@@ -247,9 +247,9 @@
         }
       },
       "dist": {
-        "url": "https://plugin.blessing.dreamcraft.eu.org/releases/20261120-patch-2/fast-login_0.1.3_php85.zip",
-        "shasum": "cd684d0041ea99bf5ee188d7be7a945a790be562",
-        "sha256": "bb5367e9dbf0dfe02795aeab599296a8bfe31fce3d64e2fd0dcc0ec89982d04c"
+        "url": "https://plugin.blessing.dreamcraft.eu.org/releases/20261207-patch/fast-login_0.1.3_php85.zip",
+        "shasum": "1ee45399ccbab1cb5d593d14058c7cc6bb4af0a1",
+        "sha256": "149448eb94c684eb62e4118a275b3ab91b80b8e98c0cac867e0e93c99137815a"
       }
     },
     {
@@ -273,9 +273,9 @@
         }
       },
       "dist": {
-        "url": "https://plugin.blessing.dreamcraft.eu.org/releases/20261120-patch-2/forum-integration_4.1.1_php85.zip",
-        "shasum": "0425290a662b15e5a6d1d314503a62302f95a41b",
-        "sha256": "1204271318f0f4ff04b83358391325db771a9ba2622744d2c202d47121e72b64"
+        "url": "https://plugin.blessing.dreamcraft.eu.org/releases/20261207-patch/forum-integration_4.1.1_php85.zip",
+        "shasum": "4242269a1fdcc29c5f078dec2022ce6a062a9ff3",
+        "sha256": "64ef02e87b1f7df5ad1747ea8b928d076b6b1d0bde163d3ac6988b4be662c17d"
       }
     },
     {
@@ -299,9 +299,9 @@
         }
       },
       "dist": {
-        "url": "https://plugin.blessing.dreamcraft.eu.org/releases/20261120-patch-2/google-adsense_0.0.1_php85.zip",
-        "shasum": "63bbe9d3e78afdf7e7d00791e32719e02a9f11b5",
-        "sha256": "0ca7dbc7896a7496d0b2f171589721cd6717bde555d3fbc7e35a4b19f955f68a"
+        "url": "https://plugin.blessing.dreamcraft.eu.org/releases/20261207-patch/google-adsense_0.0.1_php85.zip",
+        "shasum": "93320457e34f9702913bd362394b83dfa6749b8c",
+        "sha256": "21402b5eecab5afb55630ff7a0d49f2d1dcd78fd0d6da403b273cf96cbd1eefc"
       }
     },
     {
@@ -323,9 +323,9 @@
         }
       },
       "dist": {
-        "url": "https://plugin.blessing.dreamcraft.eu.org/releases/20261120-patch-2/gravatar_0.1.3_php85.zip",
-        "shasum": "52e3479583048c600af1146c013f1af52e1bc5b0",
-        "sha256": "5b75c526c85dd9d23a12624a5e8ab886586fa71a2d719a31b4d83d7b3a872aa7"
+        "url": "https://plugin.blessing.dreamcraft.eu.org/releases/20261207-patch/gravatar_0.1.3_php85.zip",
+        "shasum": "34b89b924084e654af80ea4f8a8db64720914d22",
+        "sha256": "e6bf7409c6384f9d9573b28687e4e0c3451a0e5ac1ec7d53662978664f4d77fb"
       }
     },
     {
@@ -349,9 +349,9 @@
         }
       },
       "dist": {
-        "url": "https://plugin.blessing.dreamcraft.eu.org/releases/20261120-patch-2/gtag-js_0.1.2_php85.zip",
-        "shasum": "d3ef56b9f9d214bb343849621d29cc35df5849c5",
-        "sha256": "b344c2951f2b1dac3aad233eb34937e6d93f6cf82b13503355bbedfcd06ead75"
+        "url": "https://plugin.blessing.dreamcraft.eu.org/releases/20261207-patch/gtag-js_0.1.2_php85.zip",
+        "shasum": "1b749ae0b62357c78469075555a4bfde287ac964",
+        "sha256": "63bec3d1bc81d2dbc43a515d1d3239e8a4fffc2a2d59bc4107bd7ad33da6287b"
       }
     },
     {
@@ -376,9 +376,9 @@
         }
       },
       "dist": {
-        "url": "https://plugin.blessing.dreamcraft.eu.org/releases/20261120-patch-2/hello-dolly_1.3.0_php85.zip",
-        "shasum": "e8aff00fc242cbf4e95a2ead23e11cf4ee91972d",
-        "sha256": "bf14f20458646ba3c500d1e60e19d2b96adc6263a5e6bd0c67d61b04bb0b5d64"
+        "url": "https://plugin.blessing.dreamcraft.eu.org/releases/20261207-patch/hello-dolly_1.3.0_php85.zip",
+        "shasum": "8c7b2e15bb806f60a86cabac4aa48f1243c61378",
+        "sha256": "126083cac045539bea8936f4bc5e8b21da630ff14a6b0864d5dd4ab4d6a3fc74"
       }
     },
     {
@@ -400,9 +400,9 @@
         }
       },
       "dist": {
-        "url": "https://plugin.blessing.dreamcraft.eu.org/releases/20261120-patch-2/hide-advanced-menu_1.0.1_php85.zip",
-        "shasum": "e84e89d6fade602df074885de4fdc7675216787a",
-        "sha256": "6c02d0890eee7f33fecbb9f04229197892e5a6f64739ffdd66a500d557978a72"
+        "url": "https://plugin.blessing.dreamcraft.eu.org/releases/20261207-patch/hide-advanced-menu_1.0.1_php85.zip",
+        "shasum": "dc4aa7ce6533d2b7607f9c46c4e46d07ebc0009a",
+        "sha256": "fda28e5d549ee3545dfd657d03aa5096fc5316609a7b4f1323026b4bec6e61e3"
       }
     },
     {
@@ -427,9 +427,9 @@
         }
       },
       "dist": {
-        "url": "https://plugin.blessing.dreamcraft.eu.org/releases/20261120-patch-2/hitokoto_1.3.0_php85.zip",
-        "shasum": "0079bc4e982374aafbae915cd57d866c674ca544",
-        "sha256": "296f6867c2485e116edc0918f51d42eedbeed58e25bdd73cf2df4593dc08345a"
+        "url": "https://plugin.blessing.dreamcraft.eu.org/releases/20261207-patch/hitokoto_1.3.0_php85.zip",
+        "shasum": "52f85803a050de789d420ad776c00f885e42c7d2",
+        "sha256": "48b5f29e7a8c4b4840776cca4e3135c55113cf58a5a18bc5a973983db56d616f"
       }
     },
     {
@@ -451,9 +451,9 @@
         }
       },
       "dist": {
-        "url": "https://plugin.blessing.dreamcraft.eu.org/releases/20261120-patch-2/insane-profile-cache_4.0.3_php85.zip",
-        "shasum": "50d650c9fb107e5bfca07962fff0eb80b85ed7f9",
-        "sha256": "e974aea60054d9fa23b593258c0f26b476e7948e82771472e9caf5e559173d1e"
+        "url": "https://plugin.blessing.dreamcraft.eu.org/releases/20261207-patch/insane-profile-cache_4.0.3_php85.zip",
+        "shasum": "27c0d5b426abb1f653b1f6d07bd65beb418945e2",
+        "sha256": "3b84c67159a910a73a8b5f15f3bb9d751ac92592d6125c6ef0c527e748a68479"
       }
     },
     {
@@ -474,14 +474,14 @@
         }
       },
       "dist": {
-        "url": "https://plugin.blessing.dreamcraft.eu.org/releases/20261120-patch-2/insider_1.0.2_php85.zip",
-        "shasum": "bee74053f12800b1bad87275e319957f9784c9f4",
-        "sha256": "e8f9810361939823d5b57bbb174dd294be87a9fe54d379e6f3ba7facf2d29d48"
+        "url": "https://plugin.blessing.dreamcraft.eu.org/releases/20261207-patch/insider_1.0.2_php85.zip",
+        "shasum": "775bfbaa4d6d3c89db57aaa61e97b20c1198583e",
+        "sha256": "f195f8735208fbcf6e901c1216480207116e714c06253cb4a046e796f1b3a062"
       }
     },
     {
       "name": "invitation-codes",
-      "version": "3.1.2+php85.1",
+      "version": "3.1.3+php85.1",
       "title": "Registration Invitation Codes",
       "description": "Require invitation codes for users when registering.",
       "author": "printempw",
@@ -498,9 +498,9 @@
         }
       },
       "dist": {
-        "url": "https://plugin.blessing.dreamcraft.eu.org/releases/20261120-patch-2/invitation-codes_3.1.2_php85.zip",
-        "shasum": "14c40d6df932a49af352a6c649de154f6f4d1f72",
-        "sha256": "bc63d7db0696902dd4270dd27e4d94bb638098249be6a510e386d651ab8d7f81"
+        "url": "https://plugin.blessing.dreamcraft.eu.org/releases/20261207-patch/invitation-codes_3.1.3_php85.zip",
+        "shasum": "a7e60239263f3ffd6615b5da7212ff9b3c291d11",
+        "sha256": "6d64e4eed389eddbe0e47bec94b780a97b0e03318ca59fffa31d3e5a7afa3db1"
       }
     },
     {
@@ -522,9 +522,9 @@
         }
       },
       "dist": {
-        "url": "https://plugin.blessing.dreamcraft.eu.org/releases/20261120-patch-2/legacy-api_1.1.3_php85.zip",
-        "shasum": "ef60682f8d0644ad6e8f0328a58504ff9fd2da91",
-        "sha256": "4a8e6f8512a12010d1cd590216e434a4b1b457a9caa5852d91904c6a0dffc380"
+        "url": "https://plugin.blessing.dreamcraft.eu.org/releases/20261207-patch/legacy-api_1.1.3_php85.zip",
+        "shasum": "c48af321c449b416ef413e7d0cfd3b1c31751298",
+        "sha256": "dd1bdcc1252c3deb6dee1658806102084a2a19aebd7caea291491b0c4f79422c"
       }
     },
     {
@@ -547,9 +547,9 @@
         }
       },
       "dist": {
-        "url": "https://plugin.blessing.dreamcraft.eu.org/releases/20261120-patch-2/login-history_1.2.1_php85.zip",
-        "shasum": "f4cae7a3f1a60fd2d84e43b126d703b94f71301d",
-        "sha256": "8ca639faa19785540aa57eff4b577189ab48ce8962226d01616efe264215561f"
+        "url": "https://plugin.blessing.dreamcraft.eu.org/releases/20261207-patch/login-history_1.2.1_php85.zip",
+        "shasum": "e4651b2f77410227905b4fc530668b6d5ac3175e",
+        "sha256": "a352e0ad1d110f918b279c81657b8f5b63e161385aaaa37cd92e0c0a99247e54"
       }
     },
     {
@@ -572,9 +572,9 @@
         }
       },
       "dist": {
-        "url": "https://plugin.blessing.dreamcraft.eu.org/releases/20261120-patch-2/mojang-verification_2.0.0_php85.zip",
-        "shasum": "44ae901a7436a61b208e7e0a0eeaacc7a3c32968",
-        "sha256": "bb8c651836e3be96537bdd1993ba4c63fd95f35dd3a5e49031a286bb02ba8404"
+        "url": "https://plugin.blessing.dreamcraft.eu.org/releases/20261207-patch/mojang-verification_2.0.0_php85.zip",
+        "shasum": "eae80014079ac51be1838a3c1375508423d40385",
+        "sha256": "0776943ff181f9fcc46d243256d437cb24d05f4e58d66a7c6498abc74bd554f8"
       }
     },
     {
@@ -596,9 +596,9 @@
         }
       },
       "dist": {
-        "url": "https://plugin.blessing.dreamcraft.eu.org/releases/20261120-patch-2/oauth_1.0.6_php85.zip",
-        "shasum": "68329f70f0577189d58a6594f25a82bb784af1f7",
-        "sha256": "bc587649f47636bfa2e2c8944163cfe2f74e26ac062cd7a16b0aa30d3b067f65"
+        "url": "https://plugin.blessing.dreamcraft.eu.org/releases/20261207-patch/oauth_1.0.6_php85.zip",
+        "shasum": "58a4000c75565052a0bb44c1f1dce3dba7a23a9b",
+        "sha256": "63bff84eb8aa2634a645c5930db0db6661d0a44ddf49dca4adaf432e95fc3604"
       }
     },
     {
@@ -622,9 +622,9 @@
         }
       },
       "dist": {
-        "url": "https://plugin.blessing.dreamcraft.eu.org/releases/20261120-patch-2/oauth-github_0.2.5_php85.zip",
-        "shasum": "d9fb3fd266330db252237bf7c1e435f4be9b95e9",
-        "sha256": "10eba0cd96d2d5e28efff0cb47487d44cd305d30b21c053ef5ae76b7c7cafc5c"
+        "url": "https://plugin.blessing.dreamcraft.eu.org/releases/20261207-patch/oauth-github_0.2.5_php85.zip",
+        "shasum": "c84ea7fd091676df288ed93e6af79a9df82d0f12",
+        "sha256": "f60e905eabcb3731b5fa1c94df53160667216cdf6b566e9f4ac5a73e6b100e4d"
       }
     },
     {
@@ -648,9 +648,9 @@
         }
       },
       "dist": {
-        "url": "https://plugin.blessing.dreamcraft.eu.org/releases/20261120-patch-2/oauth-google_0.1.5_php85.zip",
-        "shasum": "4d786d9dce4fb0a13d423dbe48ee265cf4433e22",
-        "sha256": "53d8a5b2de273f2a693bcd925d9c1b7ae3b9954735e54fa01a4c9645e8206717"
+        "url": "https://plugin.blessing.dreamcraft.eu.org/releases/20261207-patch/oauth-google_0.1.5_php85.zip",
+        "shasum": "4bfc2304d21c307564649ff96a937b377999836f",
+        "sha256": "5e08a268e4bc1bc28727f05acdeb494904b4fe4016835c19f859bf38faf2c03b"
       }
     },
     {
@@ -673,9 +673,9 @@
         }
       },
       "dist": {
-        "url": "https://plugin.blessing.dreamcraft.eu.org/releases/20261120-patch-2/oauth-littleskin_0.2.6_php85.zip",
-        "shasum": "8a9ed852a364765e4276cb19b121b1c3d9e4ee95",
-        "sha256": "2908888e463837014d937d39ea7ba90606d5f7045d66611ce0e2338e283d13d3"
+        "url": "https://plugin.blessing.dreamcraft.eu.org/releases/20261207-patch/oauth-littleskin_0.2.6_php85.zip",
+        "shasum": "df186b47469fc4218a6beec9f67e4367c9972bcd",
+        "sha256": "cc32aeba921754ee58364d9b0c2bc36dc9df375f4f9c3acb2994ad3d60d6f6f0"
       }
     },
     {
@@ -699,9 +699,9 @@
         }
       },
       "dist": {
-        "url": "https://plugin.blessing.dreamcraft.eu.org/releases/20261120-patch-2/oauth-microsoft-live_0.2.6_php85.zip",
-        "shasum": "259c912575651c676d7c5be4020d039b79668a99",
-        "sha256": "8d1433331e9c8c9bfedae2784a62c627c7850f84df34ce3fc2b4dde1ae4c6e0b"
+        "url": "https://plugin.blessing.dreamcraft.eu.org/releases/20261207-patch/oauth-microsoft-live_0.2.6_php85.zip",
+        "shasum": "a14e9833890d9a67491ec9bc09d71a2d4f5448b9",
+        "sha256": "ac6b53d0f0138e77c979fdf2234b566bb4e86187c98b66bcae1b09665625405d"
       }
     },
     {
@@ -723,9 +723,9 @@
         }
       },
       "dist": {
-        "url": "https://plugin.blessing.dreamcraft.eu.org/releases/20261120-patch-2/password-algorithm-transition_2.2.1_php85.zip",
-        "shasum": "c715001ff6d949f7d64edb3cf29e03cedeebd126",
-        "sha256": "5d12ff6a6b85dc41e021ee98f87612cd69cfb10fc77a9a0fea72ffc0430332d0"
+        "url": "https://plugin.blessing.dreamcraft.eu.org/releases/20261207-patch/password-algorithm-transition_2.2.1_php85.zip",
+        "shasum": "31b5e0adc36d42cf6bfc2536e04c0b93b986d7cb",
+        "sha256": "df5825f9e5b5b594569f550c9a094aee2c3f76eabc148370c7ec915e4e9c2640"
       }
     },
     {
@@ -746,9 +746,9 @@
         }
       },
       "dist": {
-        "url": "https://plugin.blessing.dreamcraft.eu.org/releases/20261120-patch-2/pray-for-kyoto-animation_1.0.3_php85.zip",
-        "shasum": "8882a24066c63aab19191245db2af3f39327e53f",
-        "sha256": "339d2169e5f48c95c703a890eedf865a8e13754028a1e52166617b0a16b79288"
+        "url": "https://plugin.blessing.dreamcraft.eu.org/releases/20261207-patch/pray-for-kyoto-animation_1.0.3_php85.zip",
+        "shasum": "41bef54f72be23e328b71a525e99e77fb4aa6235",
+        "sha256": "191498aeae7f68ca2c5fda4b4aa2111ae12e480893894647c6290a1a091423a9"
       }
     },
     {
@@ -770,9 +770,9 @@
         }
       },
       "dist": {
-        "url": "https://plugin.blessing.dreamcraft.eu.org/releases/20261120-patch-2/predis_1.0.1_php85.zip",
-        "shasum": "bf449e1851f3e37d6af2ea7deb59e6caf0e1a86c",
-        "sha256": "9823178e6d24313d3efda0e1ffe91e6aa71ae150eb1a5b2700fd2e63a05fe702"
+        "url": "https://plugin.blessing.dreamcraft.eu.org/releases/20261207-patch/predis_1.0.1_php85.zip",
+        "shasum": "78ddff738b7dab7f16a70e4bbcadc7aff4595104",
+        "sha256": "28808e572160d1c3396a928e49a1a6230f36da86bba6e9d34f8bb4c6abe0e6b2"
       }
     },
     {
@@ -793,9 +793,9 @@
         }
       },
       "dist": {
-        "url": "https://plugin.blessing.dreamcraft.eu.org/releases/20261120-patch-2/purge-azure-global-cdn_1.1.2_php85.zip",
-        "shasum": "09008e636e0484d1eca36798103a0751562a9c1c",
-        "sha256": "c41b6eb35542a489cd08571ba9a30f5591ade741358782eb5723995dcf4f9e63"
+        "url": "https://plugin.blessing.dreamcraft.eu.org/releases/20261207-patch/purge-azure-global-cdn_1.1.2_php85.zip",
+        "shasum": "5f97bf2b41899a57ef36be5973491279b66811ab",
+        "sha256": "6caeff494fcdfffb3e6131cc137798beb90745832b748d3b9bb800a8c28de081"
       }
     },
     {
@@ -816,9 +816,9 @@
         }
       },
       "dist": {
-        "url": "https://plugin.blessing.dreamcraft.eu.org/releases/20261120-patch-2/refresh-ali-cdn_1.0.1_php85.zip",
-        "shasum": "8e253bf24d375b8f6ed8a6e208e0133bf5d85443",
-        "sha256": "4b24718c9092e029a599c96d4e5e122e81cd722d4bec4e0b1268143e37ecfb7f"
+        "url": "https://plugin.blessing.dreamcraft.eu.org/releases/20261207-patch/refresh-ali-cdn_1.0.1_php85.zip",
+        "shasum": "d0eb1e41b56a9b0406905f252676c10bc07d20bf",
+        "sha256": "c1b84043a1c1b54a6e85b3068aa368f15df5589fefa65e7142e3189353f5035d"
       }
     },
     {
@@ -839,9 +839,9 @@
         }
       },
       "dist": {
-        "url": "https://plugin.blessing.dreamcraft.eu.org/releases/20261120-patch-2/refresh-qcloud-cdn_2.1.3_php85.zip",
-        "shasum": "7959a764e54a4b8eeaaa6c9c289f6f64a812bf44",
-        "sha256": "7744b3c5262b32379c2134c29eafc09fc1d161f4efc60a6ada8d9d1586ea2f3f"
+        "url": "https://plugin.blessing.dreamcraft.eu.org/releases/20261207-patch/refresh-qcloud-cdn_2.1.3_php85.zip",
+        "shasum": "d09173aa1c5506752b3518d2e7e1ec5b637340c4",
+        "sha256": "f28bded2cbdf0fb0741c144184e73f049e4416fee63b56d8c6d085461362a321"
       }
     },
     {
@@ -863,15 +863,15 @@
         }
       },
       "dist": {
-        "url": "https://plugin.blessing.dreamcraft.eu.org/releases/20261120-patch-2/remote-addr_0.1.1_php85.zip",
-        "shasum": "5f2009a19f554f84359e3540068437af86d0c64a",
-        "sha256": "371806f8aa7a7ca56dde301952a529fc1fdf2fe837dfb21df8537775e647a96e"
+        "url": "https://plugin.blessing.dreamcraft.eu.org/releases/20261207-patch/remote-addr_0.1.1_php85.zip",
+        "shasum": "4b5a6ff4235297864fe5134707f4fa5dde2dbfa7",
+        "sha256": "ca9950ac5864cf56f0c332125bcc01573417a5b8e83afc7b920f050557d064ac"
       }
     },
     {
       "name": "restricted-email-domains",
       "title": "Email Domains Restriction",
-      "version": "0.3.0+php85.1",
+      "version": "0.3.1+php85.1",
       "description": "Restrict email domain names for registration.",
       "author": "GPlane",
       "url": "https://gplane.win/",
@@ -888,17 +888,17 @@
         }
       },
       "dependencies": {
-        "nanoid": "^4.0.0"
+        "nanoid": "^5.1.16"
       },
       "dist": {
-        "url": "https://plugin.blessing.dreamcraft.eu.org/releases/20261120-patch-2/restricted-email-domains_0.3.0_php85.zip",
-        "shasum": "4480dfbb4fa90eeb2da2e1785c9ba83515917504",
-        "sha256": "681a8b47eed4806cc149c173a1369798a63cee603c1662c48f032ca7af31edc2"
+        "url": "https://plugin.blessing.dreamcraft.eu.org/releases/20261207-patch/restricted-email-domains_0.3.1_php85.zip",
+        "shasum": "c8f31e00d4915b9d9ed9a98c2940ff5b691bff7e",
+        "sha256": "b326f02c1fff3232257a2d38832d7af0d02d53b6a2bf926b6356197610233698"
       }
     },
     {
       "name": "share-registration-link",
-      "version": "2.0.2+php85.1",
+      "version": "2.0.3+php85.1",
       "title": "分享注册链接",
       "description": "允许用户分享注册链接并获得积分",
       "author": "GPlane",
@@ -915,14 +915,14 @@
         }
       },
       "dist": {
-        "url": "https://plugin.blessing.dreamcraft.eu.org/releases/20261120-patch-2/share-registration-link_2.0.2_php85.zip",
-        "shasum": "22a01d76d0819e5fe433ad9bca7cc5b735fd3761",
-        "sha256": "745e65ed5974847c123900a2ae04896ea620516d3535b1106027de22b06d3824"
+        "url": "https://plugin.blessing.dreamcraft.eu.org/releases/20261207-patch/share-registration-link_2.0.3_php85.zip",
+        "shasum": "04e3449473535ffe0bfba6d85de49fade98b25a1",
+        "sha256": "62bb4bf74ab84ac6abbb3ecaef1349f5e6f96b890f04bbf061852a59d603ea4b"
       }
     },
     {
       "name": "single-player-limit",
-      "version": "3.0.4+php85.1",
+      "version": "3.0.5+php85.1",
       "title": "Single Player Limitation",
       "description": "Enforce each user can own only one user.",
       "author": "GPlane",
@@ -939,15 +939,15 @@
         }
       },
       "dist": {
-        "url": "https://plugin.blessing.dreamcraft.eu.org/releases/20261120-patch-2/single-player-limit_3.0.4_php85.zip",
-        "shasum": "c3c82736e486edbdfc0c41effaa80900c0188169",
-        "sha256": "e13309d7f87b74cc692492a66a85554983a74d2a3aae148cfe54cebc316c99ac"
+        "url": "https://plugin.blessing.dreamcraft.eu.org/releases/20261207-patch/single-player-limit_3.0.5_php85.zip",
+        "shasum": "8f905d35305d53a5960e01fb2ca3da6f08399bf8",
+        "sha256": "3c7d0cdf0fd57ab1da9e570d0ee17dd0981fd8e03978334cdd094e48ca643d83"
       }
     },
     {
       "name": "texture-description",
       "title": "Texture Description",
-      "version": "1.3.2+php85.1",
+      "version": "1.3.3+php85.1",
       "description": "Allow users to add description for texture.",
       "author": "Steven Qiu & GPlane",
       "url": "",
@@ -964,9 +964,9 @@
         }
       },
       "dist": {
-        "url": "https://plugin.blessing.dreamcraft.eu.org/releases/20261120-patch-2/texture-description_1.3.2_php85.zip",
-        "shasum": "58a8782ce7d9a199356be3cc47ae787be7279d0e",
-        "sha256": "31fbb431fadf82139ddabbfb9c3a6a7925cf8e34dad94e2eb2329a2b9cc11fd6"
+        "url": "https://plugin.blessing.dreamcraft.eu.org/releases/20261207-patch/texture-description_1.3.3_php85.zip",
+        "shasum": "4df25d33346cdd46fb6c149dead6e8f9fc9c4dab",
+        "sha256": "244112d9c05db03bca6c1c835df8835e5cf8d757f42382a5167d0ef60b215161"
       }
     },
     {
@@ -988,9 +988,9 @@
         }
       },
       "dist": {
-        "url": "https://plugin.blessing.dreamcraft.eu.org/releases/20261120-patch-2/texture-type-cast_0.4.0_php85.zip",
-        "shasum": "3d8e5bed1d8a4551f5f1ea875be931d4c8de3656",
-        "sha256": "09ae3fd67e3848a4fe860ca0256b3f063f62c6d4cb34f7493d23e7652aba4b47"
+        "url": "https://plugin.blessing.dreamcraft.eu.org/releases/20261207-patch/texture-type-cast_0.4.0_php85.zip",
+        "shasum": "982ad8089bf3d6d8ab6178a528ea3cb07185d246",
+        "sha256": "7f4e05653b25c66a349953d8d143c95bc4e128fe477c4c96cbf7e6c6a3ba42c7"
       }
     },
     {
@@ -1013,9 +1013,9 @@
         }
       },
       "dist": {
-        "url": "https://plugin.blessing.dreamcraft.eu.org/releases/20261120-patch-2/textures-aliyun-oss_2.0.6_php85.zip",
-        "shasum": "acb3637786dd8e734d79276d8af70af02f104b8a",
-        "sha256": "7638ce442a481442661e0a0de5353a4116af267ecec15b491c80e674a895b456"
+        "url": "https://plugin.blessing.dreamcraft.eu.org/releases/20261207-patch/textures-aliyun-oss_2.0.6_php85.zip",
+        "shasum": "8efa103ea95a124fcad3a9cfed8c34acfc4f850c",
+        "sha256": "509fb6eba192076ef4ffa501cadd358ed14b0a54c7cecc20331a28736865d7ec"
       }
     },
     {
@@ -1038,9 +1038,9 @@
         }
       },
       "dist": {
-        "url": "https://plugin.blessing.dreamcraft.eu.org/releases/20261120-patch-2/textures-qcloud-cos_2.0.5_php85.zip",
-        "shasum": "6323b1f188dab9840461548406e4a88568259d60",
-        "sha256": "4b7ec34eb3b7588c593b12c447fed585400d64d3d47e023904c9c7e6f823986b"
+        "url": "https://plugin.blessing.dreamcraft.eu.org/releases/20261207-patch/textures-qcloud-cos_2.0.5_php85.zip",
+        "shasum": "49a2314a86dd0a6a91d9cdb55b21d7bc9f1d8f45",
+        "sha256": "dcda0c401d9bd7a9a43e62339e4d7abab0fe431f1155fe17ddf5548736ce0ce6"
       }
     },
     {
@@ -1063,9 +1063,9 @@
         }
       },
       "dist": {
-        "url": "https://plugin.blessing.dreamcraft.eu.org/releases/20261120-patch-2/textures-qiniu-storage_2.0.5_php85.zip",
-        "shasum": "1f6868991952c38e6b7856c4af91ae871cdea7f6",
-        "sha256": "932ed88f9411c6dcaf425b8b1eb068c7fe46eccc634e85274dae54f2c831612a"
+        "url": "https://plugin.blessing.dreamcraft.eu.org/releases/20261207-patch/textures-qiniu-storage_2.0.5_php85.zip",
+        "shasum": "77f3b6f714ea2285af7dd8cd0714eb58074a137c",
+        "sha256": "5e6401673c52a05d1673e9fee8f7d0966f937c4efd3119bd1d58dae2809469a8"
       }
     },
     {
@@ -1086,9 +1086,9 @@
         }
       },
       "dist": {
-        "url": "https://plugin.blessing.dreamcraft.eu.org/releases/20261120-patch-2/trust-proxies_0.1.3_php85.zip",
-        "shasum": "14c2d1ad0ea7814ec37098763a86d20ee5006014",
-        "sha256": "47a99628b5871c2e93396f0cca6d020f2341904dc61cb5b0ac392751a4058f10"
+        "url": "https://plugin.blessing.dreamcraft.eu.org/releases/20261207-patch/trust-proxies_0.1.3_php85.zip",
+        "shasum": "cad981df1e088a8e9071edd8855d07977690355b",
+        "sha256": "0c7588df1b86fe5b3bdb7307ec8527b9589b4f3b236bf4c88beb2987069621a8"
       }
     },
     {
@@ -1111,9 +1111,9 @@
         }
       },
       "dist": {
-        "url": "https://plugin.blessing.dreamcraft.eu.org/releases/20261120-patch-2/two-factor_1.0.1_php85.zip",
-        "shasum": "4d31f550db8ae205d856be7e1948a4b603304fa3",
-        "sha256": "f2ed62ddf147d9564fcc845e7baaed8c8540415f7ece470dadbccebee35e34cd"
+        "url": "https://plugin.blessing.dreamcraft.eu.org/releases/20261207-patch/two-factor_1.0.1_php85.zip",
+        "shasum": "b0b4f896986c17bd04f63e3c43a1b6f55991a6d2",
+        "sha256": "f07f661ad2d21d3636981df1b909c57b24c92d204c5e68c49a2b20025d1749ee"
       }
     },
     {
@@ -1135,9 +1135,9 @@
         }
       },
       "dist": {
-        "url": "https://plugin.blessing.dreamcraft.eu.org/releases/20261120-patch-2/usm-api_1.2.3_php85.zip",
-        "shasum": "a122cb97ba6e9bae828fece9df1ab53ae2c2cb35",
-        "sha256": "5b105a398186892a7585267ef76da382b3d5b96d96c2442781eddc02afd73c3f"
+        "url": "https://plugin.blessing.dreamcraft.eu.org/releases/20261207-patch/usm-api_1.2.3_php85.zip",
+        "shasum": "e99e31808ff50463537eaed12dc890d6a8d9e1d5",
+        "sha256": "f99b064663756b30860916174eacef196d07a1558966e1db1fda1e631b9805e0"
       }
     },
     {
@@ -1160,9 +1160,9 @@
       },
       "license": "MIT",
       "dist": {
-        "url": "https://plugin.blessing.dreamcraft.eu.org/releases/20261120-patch-2/wecom-login_1.5.3_php85.zip",
-        "shasum": "609da1a3bc19287909c56148c21fc23b3b7a0adb",
-        "sha256": "197e559fbd596a08da701118c116e1cbb4664b18d9a4e45c7bcdd1dc3b55a204"
+        "url": "https://plugin.blessing.dreamcraft.eu.org/releases/20261207-patch/wecom-login_1.5.3_php85.zip",
+        "shasum": "230ceeea6ece1fa7142787ad6680350c5e12303b",
+        "sha256": "7703f6c624189c5a81cd37ae8fcb92e9aeee6974e168fcf3fee4a749ae9abc82"
       }
     },
     {
@@ -1184,9 +1184,9 @@
         }
       },
       "dist": {
-        "url": "https://plugin.blessing.dreamcraft.eu.org/releases/20261120-patch-2/yggdrasil-api_5.2.3_php85.zip",
-        "shasum": "c67d5834c66b30183b48f8baf8c0e4a3898a5334",
-        "sha256": "1faa0999390e80501733b3212eea0dfc1d77837ef5452ed7106e1620edb74013"
+        "url": "https://plugin.blessing.dreamcraft.eu.org/releases/20261207-patch/yggdrasil-api_5.2.3_php85.zip",
+        "shasum": "d70fe1349e1dcd5485bd32b73834e152ec16e160",
+        "sha256": "ad5f8e33029f6a30fda722cbb0d8eb173b49524ad66547b660bef2517214204c"
       }
     },
     {
@@ -1211,9 +1211,9 @@
         }
       },
       "dist": {
-        "url": "https://plugin.blessing.dreamcraft.eu.org/releases/20261120-patch-2/yggdrasil-connect_6.2.1_php85.zip",
-        "shasum": "a3fc62c83ac13c37fc00bc407a0a4e064ad5625f",
-        "sha256": "e45151b2f5cdca8f284ef0dd0e6fe85a2ee9371eefd45b3dc4e70f2a4b0e161e"
+        "url": "https://plugin.blessing.dreamcraft.eu.org/releases/20261207-patch/yggdrasil-connect_6.2.1_php85.zip",
+        "shasum": "92cae1118bec226b4e1480c6f05712d35de3f9e2",
+        "sha256": "e469e1b7431f2be3580f410667644ce0d9fc807e53242ce9ad4b336e5e33450d"
       }
     }
   ]

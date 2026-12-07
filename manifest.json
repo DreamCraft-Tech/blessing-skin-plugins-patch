@@ -1,13 +1,14 @@
 {
-  "commit": "b4c509d8460bf22110a5415bca8897b76e95c80f",
+  "build_inputs_sha256": "66fbba1b6ad86dca492c74f867b9b42f78986c79e89cbc5154c78014603d0825",
+  "commit": "4667fbe29c2a49b0f717930401d7928a8fa563a1",
   "php": "8.5",
-  "catalog_sha256": "d6e5fd66a37892fb89aee8bae14f5ea684f6afe9e604e35ed20c3eb6b07f9449",
+  "catalog_sha256": "607c9bda5449fb3af703c52354b3c4ff8ed4ebdedf2845062d2714a66dff6cd7",
   "packages": [
     {
       "name": "204-for-unexisted-players",
       "version": "0.1.4+php85.1",
       "filename": "204-for-unexisted-players_0.1.4_php85.zip",
-      "sha256": "c1738cfdc3ec7ecba35b9a23e5198dfa1a5397ec7614e4ba50b1bf175df2a48e",
+      "sha256": "d4fc1c031368c39607c05dbe24a17162406690aeb1ca9f857381822590064b08",
       "metadata": {
         "en": {
           "name": "204-for-unexisted-players",
@@ -53,7 +54,7 @@
       "name": "authme-integration",
       "version": "2.4.3+php85.1",
       "filename": "authme-integration_2.4.3_php85.zip",
-      "sha256": "af8709f0a69796077788dc716548f000ba33000a20312df500273817b1f2a549",
+      "sha256": "7fd02ff638af11a41a977e51f00531bd4a6d24bed09cd6e3caa066c3eec45848",
       "metadata": {
         "en": {
           "name": "authme-integration",
@@ -101,7 +102,7 @@
       "name": "batch-import",
       "version": "4.1.2+php85.1",
       "filename": "batch-import_4.1.2_php85.zip",
-      "sha256": "f3eff05dad28f36f509884179b4c80e44b8a4a01a9cf2fd5153f53f3935221cd",
+      "sha256": "a228d73627c0114c044dccd22fff62c74fd0885ea3a24439580a999a5ff70301",
       "metadata": {
         "en": {
           "name": "batch-import",
@@ -147,7 +148,7 @@
       "name": "cdn-real-ip",
       "version": "1.0.1",
       "filename": "cdn-real-ip_1.0.1_php85.zip",
-      "sha256": "3d9bac7615ada44295ec1d64064fe538fdb54e2580e97d14620383158eeb4ede",
+      "sha256": "ff0978e82f1c3f17e8e7414c07f028f2c01ee7021880e29fe1efd42543c202dd",
       "metadata": {
         "en": {
           "name": "cdn-real-ip",
@@ -195,7 +196,7 @@
       "name": "config-generator",
       "version": "3.2.2+php85.1",
       "filename": "config-generator_3.2.2_php85.zip",
-      "sha256": "773fc7bef79e29a1de9fb7947bcca20f465e8d0cab521c38509ef3a307aa7a85",
+      "sha256": "0e68d6448fb903a2b70cafe1009fe18d12f6750bd1730591c2ded7e14d3238ab",
       "metadata": {
         "en": {
           "name": "config-generator",
@@ -255,7 +256,7 @@
       "name": "daily-luck",
       "version": "1.2.3",
       "filename": "daily-luck_1.2.3_php85.zip",
-      "sha256": "3d24f336090f581eb3379e7cde7d5b5ae7ed5e2d75e4ef2930930d9d61699dd4",
+      "sha256": "05e62332bf6ba552e05fd0d2b0946242b431b0a9f9ab9c6f2f8c3c8b4dc5d9a8",
       "metadata": {
         "en": {
           "name": "daily-luck",
@@ -303,7 +304,7 @@
       "name": "disable-registration",
       "version": "1.0.3+php85.1",
       "filename": "disable-registration_1.0.3_php85.zip",
-      "sha256": "81b9430b62fb6f875d337ad137046498063d89e66cbc5484a6ac55a007d70667",
+      "sha256": "e4b19113b651c2044b44596ddd7e9c543d623b73a15f2425b5397f89490bcd17",
       "metadata": {
         "en": {
           "name": "disable-registration",
@@ -349,7 +350,7 @@
       "name": "embedded-comment",
       "version": "1.0.4+php85.1",
       "filename": "embedded-comment_1.0.4_php85.zip",
-      "sha256": "2164948d928914ce395096326de1555a5fea103e31282f6cc65e89bf882a8db9",
+      "sha256": "9497949366d60757d8c5484ee46c415ecda92ea06598ae3397e3434d0400e098",
       "metadata": {
         "en": {
           "name": "embedded-comment",
@@ -397,7 +398,7 @@
       "name": "eruda",
       "version": "1.0.1+php85.1",
       "filename": "eruda_1.0.1_php85.zip",
-      "sha256": "e53aa0737b4ef412c2138c778cbed79b0d0ba0d707b8a978e6389f0a303e79de",
+      "sha256": "10b73a3c79539221967ba80d7b8c4e6135d2ae23a4f50f63fcbbbf0229cfb7b3",
       "metadata": {
         "en": {
           "name": "eruda",
@@ -441,7 +442,7 @@
       "name": "fast-login",
       "version": "0.1.3+php85.1",
       "filename": "fast-login_0.1.3_php85.zip",
-      "sha256": "bb5367e9dbf0dfe02795aeab599296a8bfe31fce3d64e2fd0dcc0ec89982d04c",
+      "sha256": "149448eb94c684eb62e4118a275b3ab91b80b8e98c0cac867e0e93c99137815a",
       "metadata": {
         "en": {
           "name": "fast-login",
@@ -489,7 +490,7 @@
       "name": "forum-integration",
       "version": "4.1.1+php85.1",
       "filename": "forum-integration_4.1.1_php85.zip",
-      "sha256": "1204271318f0f4ff04b83358391325db771a9ba2622744d2c202d47121e72b64",
+      "sha256": "64ef02e87b1f7df5ad1747ea8b928d076b6b1d0bde163d3ac6988b4be662c17d",
       "metadata": {
         "en": {
           "name": "forum-integration",
@@ -539,7 +540,7 @@
       "name": "google-adsense",
       "version": "0.0.1+php85.1",
       "filename": "google-adsense_0.0.1_php85.zip",
-      "sha256": "0ca7dbc7896a7496d0b2f171589721cd6717bde555d3fbc7e35a4b19f955f68a",
+      "sha256": "21402b5eecab5afb55630ff7a0d49f2d1dcd78fd0d6da403b273cf96cbd1eefc",
       "metadata": {
         "en": {
           "name": "google-adsense",
@@ -589,7 +590,7 @@
       "name": "gravatar",
       "version": "0.1.3+php85.1",
       "filename": "gravatar_0.1.3_php85.zip",
-      "sha256": "5b75c526c85dd9d23a12624a5e8ab886586fa71a2d719a31b4d83d7b3a872aa7",
+      "sha256": "e6bf7409c6384f9d9573b28687e4e0c3451a0e5ac1ec7d53662978664f4d77fb",
       "metadata": {
         "en": {
           "name": "gravatar",
@@ -635,7 +636,7 @@
       "name": "gtag-js",
       "version": "0.1.2+php85.1",
       "filename": "gtag-js_0.1.2_php85.zip",
-      "sha256": "b344c2951f2b1dac3aad233eb34937e6d93f6cf82b13503355bbedfcd06ead75",
+      "sha256": "63bec3d1bc81d2dbc43a515d1d3239e8a4fffc2a2d59bc4107bd7ad33da6287b",
       "metadata": {
         "en": {
           "name": "gtag-js",
@@ -685,7 +686,7 @@
       "name": "hello-dolly",
       "version": "1.3.0+php85.1",
       "filename": "hello-dolly_1.3.0_php85.zip",
-      "sha256": "bf14f20458646ba3c500d1e60e19d2b96adc6263a5e6bd0c67d61b04bb0b5d64",
+      "sha256": "126083cac045539bea8936f4bc5e8b21da630ff14a6b0864d5dd4ab4d6a3fc74",
       "metadata": {
         "en": {
           "name": "hello-dolly",
@@ -737,7 +738,7 @@
       "name": "hide-advanced-menu",
       "version": "1.0.1+php85.1",
       "filename": "hide-advanced-menu_1.0.1_php85.zip",
-      "sha256": "6c02d0890eee7f33fecbb9f04229197892e5a6f64739ffdd66a500d557978a72",
+      "sha256": "fda28e5d549ee3545dfd657d03aa5096fc5316609a7b4f1323026b4bec6e61e3",
       "metadata": {
         "en": {
           "name": "hide-advanced-menu",
@@ -783,7 +784,7 @@
       "name": "hitokoto",
       "version": "1.3.0+php85.1",
       "filename": "hitokoto_1.3.0_php85.zip",
-      "sha256": "296f6867c2485e116edc0918f51d42eedbeed58e25bdd73cf2df4593dc08345a",
+      "sha256": "48b5f29e7a8c4b4840776cca4e3135c55113cf58a5a18bc5a973983db56d616f",
       "metadata": {
         "en": {
           "name": "hitokoto",
@@ -835,7 +836,7 @@
       "name": "insane-profile-cache",
       "version": "4.0.3+php85.1",
       "filename": "insane-profile-cache_4.0.3_php85.zip",
-      "sha256": "e974aea60054d9fa23b593258c0f26b476e7948e82771472e9caf5e559173d1e",
+      "sha256": "3b84c67159a910a73a8b5f15f3bb9d751ac92592d6125c6ef0c527e748a68479",
       "metadata": {
         "en": {
           "name": "insane-profile-cache",
@@ -881,7 +882,7 @@
       "name": "insider",
       "version": "1.0.2+php85.1",
       "filename": "insider_1.0.2_php85.zip",
-      "sha256": "e8f9810361939823d5b57bbb174dd294be87a9fe54d379e6f3ba7facf2d29d48",
+      "sha256": "f195f8735208fbcf6e901c1216480207116e714c06253cb4a046e796f1b3a062",
       "metadata": {
         "en": {
           "name": "insider",
@@ -923,13 +924,13 @@
     },
     {
       "name": "invitation-codes",
-      "version": "3.1.2+php85.1",
-      "filename": "invitation-codes_3.1.2_php85.zip",
-      "sha256": "bc63d7db0696902dd4270dd27e4d94bb638098249be6a510e386d651ab8d7f81",
+      "version": "3.1.3+php85.1",
+      "filename": "invitation-codes_3.1.3_php85.zip",
+      "sha256": "6d64e4eed389eddbe0e47bec94b780a97b0e03318ca59fffa31d3e5a7afa3db1",
       "metadata": {
         "en": {
           "name": "invitation-codes",
-          "version": "3.1.2+php85.1",
+          "version": "3.1.3+php85.1",
           "title": "Registration Invitation Codes",
           "description": "Require invitation codes for users when registering.",
           "author": "printempw",
@@ -948,7 +949,7 @@
         },
         "zh_CN": {
           "name": "invitation-codes",
-          "version": "3.1.2+php85.1",
+          "version": "3.1.3+php85.1",
           "title": "注册邀请码",
           "description": "在管理后台生成邀请码，只有持有邀请码才可以注册成为本站用户。",
           "author": "printempw",
@@ -971,7 +972,7 @@
       "name": "legacy-api",
       "version": "1.1.3+php85.1",
       "filename": "legacy-api_1.1.3_php85.zip",
-      "sha256": "4a8e6f8512a12010d1cd590216e434a4b1b457a9caa5852d91904c6a0dffc380",
+      "sha256": "dd1bdcc1252c3deb6dee1658806102084a2a19aebd7caea291491b0c4f79422c",
       "metadata": {
         "en": {
           "name": "legacy-api",
@@ -1017,7 +1018,7 @@
       "name": "login-history",
       "version": "1.2.1",
       "filename": "login-history_1.2.1_php85.zip",
-      "sha256": "8ca639faa19785540aa57eff4b577189ab48ce8962226d01616efe264215561f",
+      "sha256": "a352e0ad1d110f918b279c81657b8f5b63e161385aaaa37cd92e0c0a99247e54",
       "metadata": {
         "en": {
           "name": "login-history",
@@ -1065,7 +1066,7 @@
       "name": "mojang-verification",
       "version": "2.0.0+php85.1",
       "filename": "mojang-verification_2.0.0_php85.zip",
-      "sha256": "bb8c651836e3be96537bdd1993ba4c63fd95f35dd3a5e49031a286bb02ba8404",
+      "sha256": "0776943ff181f9fcc46d243256d437cb24d05f4e58d66a7c6498abc74bd554f8",
       "metadata": {
         "en": {
           "name": "mojang-verification",
@@ -1113,7 +1114,7 @@
       "name": "oauth",
       "version": "1.0.6+php85.1",
       "filename": "oauth_1.0.6_php85.zip",
-      "sha256": "bc587649f47636bfa2e2c8944163cfe2f74e26ac062cd7a16b0aa30d3b067f65",
+      "sha256": "63bff84eb8aa2634a645c5930db0db6661d0a44ddf49dca4adaf432e95fc3604",
       "metadata": {
         "en": {
           "name": "oauth",
@@ -1159,7 +1160,7 @@
       "name": "oauth-github",
       "version": "0.2.5+php85.1",
       "filename": "oauth-github_0.2.5_php85.zip",
-      "sha256": "10eba0cd96d2d5e28efff0cb47487d44cd305d30b21c053ef5ae76b7c7cafc5c",
+      "sha256": "f60e905eabcb3731b5fa1c94df53160667216cdf6b566e9f4ac5a73e6b100e4d",
       "metadata": {
         "en": {
           "name": "oauth-github",
@@ -1209,7 +1210,7 @@
       "name": "oauth-google",
       "version": "0.1.5+php85.1",
       "filename": "oauth-google_0.1.5_php85.zip",
-      "sha256": "53d8a5b2de273f2a693bcd925d9c1b7ae3b9954735e54fa01a4c9645e8206717",
+      "sha256": "5e08a268e4bc1bc28727f05acdeb494904b4fe4016835c19f859bf38faf2c03b",
       "metadata": {
         "en": {
           "name": "oauth-google",
@@ -1259,7 +1260,7 @@
       "name": "oauth-littleskin",
       "version": "0.2.6+php85.1",
       "filename": "oauth-littleskin_0.2.6_php85.zip",
-      "sha256": "2908888e463837014d937d39ea7ba90606d5f7045d66611ce0e2338e283d13d3",
+      "sha256": "cc32aeba921754ee58364d9b0c2bc36dc9df375f4f9c3acb2994ad3d60d6f6f0",
       "metadata": {
         "en": {
           "name": "oauth-littleskin",
@@ -1307,7 +1308,7 @@
       "name": "oauth-microsoft-live",
       "version": "0.2.6+php85.1",
       "filename": "oauth-microsoft-live_0.2.6_php85.zip",
-      "sha256": "8d1433331e9c8c9bfedae2784a62c627c7850f84df34ce3fc2b4dde1ae4c6e0b",
+      "sha256": "ac6b53d0f0138e77c979fdf2234b566bb4e86187c98b66bcae1b09665625405d",
       "metadata": {
         "en": {
           "name": "oauth-microsoft-live",
@@ -1357,7 +1358,7 @@
       "name": "password-algorithm-transition",
       "version": "2.2.1+php85.1",
       "filename": "password-algorithm-transition_2.2.1_php85.zip",
-      "sha256": "5d12ff6a6b85dc41e021ee98f87612cd69cfb10fc77a9a0fea72ffc0430332d0",
+      "sha256": "df5825f9e5b5b594569f550c9a094aee2c3f76eabc148370c7ec915e4e9c2640",
       "metadata": {
         "en": {
           "name": "password-algorithm-transition",
@@ -1403,7 +1404,7 @@
       "name": "pray-for-kyoto-animation",
       "version": "1.0.3+php85.1",
       "filename": "pray-for-kyoto-animation_1.0.3_php85.zip",
-      "sha256": "339d2169e5f48c95c703a890eedf865a8e13754028a1e52166617b0a16b79288",
+      "sha256": "191498aeae7f68ca2c5fda4b4aa2111ae12e480893894647c6290a1a091423a9",
       "metadata": {
         "en": {
           "name": "pray-for-kyoto-animation",
@@ -1447,7 +1448,7 @@
       "name": "predis",
       "version": "1.0.1+php85.1",
       "filename": "predis_1.0.1_php85.zip",
-      "sha256": "9823178e6d24313d3efda0e1ffe91e6aa71ae150eb1a5b2700fd2e63a05fe702",
+      "sha256": "28808e572160d1c3396a928e49a1a6230f36da86bba6e9d34f8bb4c6abe0e6b2",
       "metadata": {
         "en": {
           "name": "predis",
@@ -1493,7 +1494,7 @@
       "name": "purge-azure-global-cdn",
       "version": "1.1.2+php85.1",
       "filename": "purge-azure-global-cdn_1.1.2_php85.zip",
-      "sha256": "c41b6eb35542a489cd08571ba9a30f5591ade741358782eb5723995dcf4f9e63",
+      "sha256": "6caeff494fcdfffb3e6131cc137798beb90745832b748d3b9bb800a8c28de081",
       "metadata": {
         "en": {
           "name": "purge-azure-global-cdn",
@@ -1537,7 +1538,7 @@
       "name": "refresh-ali-cdn",
       "version": "1.0.1+php85.1",
       "filename": "refresh-ali-cdn_1.0.1_php85.zip",
-      "sha256": "4b24718c9092e029a599c96d4e5e122e81cd722d4bec4e0b1268143e37ecfb7f",
+      "sha256": "c1b84043a1c1b54a6e85b3068aa368f15df5589fefa65e7142e3189353f5035d",
       "metadata": {
         "en": {
           "name": "refresh-ali-cdn",
@@ -1581,7 +1582,7 @@
       "name": "refresh-qcloud-cdn",
       "version": "2.1.3+php85.1",
       "filename": "refresh-qcloud-cdn_2.1.3_php85.zip",
-      "sha256": "7744b3c5262b32379c2134c29eafc09fc1d161f4efc60a6ada8d9d1586ea2f3f",
+      "sha256": "f28bded2cbdf0fb0741c144184e73f049e4416fee63b56d8c6d085461362a321",
       "metadata": {
         "en": {
           "name": "refresh-qcloud-cdn",
@@ -1625,7 +1626,7 @@
       "name": "remote-addr",
       "version": "0.1.1+php85.1",
       "filename": "remote-addr_0.1.1_php85.zip",
-      "sha256": "371806f8aa7a7ca56dde301952a529fc1fdf2fe837dfb21df8537775e647a96e",
+      "sha256": "ca9950ac5864cf56f0c332125bcc01573417a5b8e83afc7b920f050557d064ac",
       "metadata": {
         "en": {
           "name": "remote-addr",
@@ -1669,14 +1670,14 @@
     },
     {
       "name": "restricted-email-domains",
-      "version": "0.3.0+php85.1",
-      "filename": "restricted-email-domains_0.3.0_php85.zip",
-      "sha256": "681a8b47eed4806cc149c173a1369798a63cee603c1662c48f032ca7af31edc2",
+      "version": "0.3.1+php85.1",
+      "filename": "restricted-email-domains_0.3.1_php85.zip",
+      "sha256": "b326f02c1fff3232257a2d38832d7af0d02d53b6a2bf926b6356197610233698",
       "metadata": {
         "en": {
           "name": "restricted-email-domains",
           "title": "Email Domains Restriction",
-          "version": "0.3.0+php85.1",
+          "version": "0.3.1+php85.1",
           "description": "Restrict email domain names for registration.",
           "author": "GPlane",
           "url": "https://gplane.win/",
@@ -1693,13 +1694,13 @@
             }
           },
           "dependencies": {
-            "nanoid": "^4.0.0"
+            "nanoid": "^5.1.16"
           }
         },
         "zh_CN": {
           "name": "restricted-email-domains",
           "title": "邮箱域名限制",
-          "version": "0.3.0+php85.1",
+          "version": "0.3.1+php85.1",
           "description": "限制用户注册时所使用的邮箱",
           "author": "GPlane",
           "url": "https://gplane.win/",
@@ -1716,20 +1717,20 @@
             }
           },
           "dependencies": {
-            "nanoid": "^4.0.0"
+            "nanoid": "^5.1.16"
           }
         }
       }
     },
     {
       "name": "share-registration-link",
-      "version": "2.0.2+php85.1",
-      "filename": "share-registration-link_2.0.2_php85.zip",
-      "sha256": "745e65ed5974847c123900a2ae04896ea620516d3535b1106027de22b06d3824",
+      "version": "2.0.3+php85.1",
+      "filename": "share-registration-link_2.0.3_php85.zip",
+      "sha256": "62bb4bf74ab84ac6abbb3ecaef1349f5e6f96b890f04bbf061852a59d603ea4b",
       "metadata": {
         "en": {
           "name": "share-registration-link",
-          "version": "2.0.2+php85.1",
+          "version": "2.0.3+php85.1",
           "title": "分享注册链接",
           "description": "允许用户分享注册链接并获得积分",
           "author": "GPlane",
@@ -1748,7 +1749,7 @@
         },
         "zh_CN": {
           "name": "share-registration-link",
-          "version": "2.0.2+php85.1",
+          "version": "2.0.3+php85.1",
           "title": "分享注册链接",
           "description": "允许用户分享注册链接并获得积分",
           "author": "GPlane",
@@ -1769,13 +1770,13 @@
     },
     {
       "name": "single-player-limit",
-      "version": "3.0.4+php85.1",
-      "filename": "single-player-limit_3.0.4_php85.zip",
-      "sha256": "e13309d7f87b74cc692492a66a85554983a74d2a3aae148cfe54cebc316c99ac",
+      "version": "3.0.5+php85.1",
+      "filename": "single-player-limit_3.0.5_php85.zip",
+      "sha256": "3c7d0cdf0fd57ab1da9e570d0ee17dd0981fd8e03978334cdd094e48ca643d83",
       "metadata": {
         "en": {
           "name": "single-player-limit",
-          "version": "3.0.4+php85.1",
+          "version": "3.0.5+php85.1",
           "title": "Single Player Limitation",
           "description": "Enforce each user can own only one user.",
           "author": "GPlane",
@@ -1794,7 +1795,7 @@
         },
         "zh_CN": {
           "name": "single-player-limit",
-          "version": "3.0.4+php85.1",
+          "version": "3.0.5+php85.1",
           "title": "单角色限制",
           "description": "限制一个用户至多只能拥有一个角色。",
           "author": "GPlane",
@@ -1815,14 +1816,14 @@
     },
     {
       "name": "texture-description",
-      "version": "1.3.2+php85.1",
-      "filename": "texture-description_1.3.2_php85.zip",
-      "sha256": "31fbb431fadf82139ddabbfb9c3a6a7925cf8e34dad94e2eb2329a2b9cc11fd6",
+      "version": "1.3.3+php85.1",
+      "filename": "texture-description_1.3.3_php85.zip",
+      "sha256": "244112d9c05db03bca6c1c835df8835e5cf8d757f42382a5167d0ef60b215161",
       "metadata": {
         "en": {
           "name": "texture-description",
           "title": "Texture Description",
-          "version": "1.3.2+php85.1",
+          "version": "1.3.3+php85.1",
           "description": "Allow users to add description for texture.",
           "author": "Steven Qiu & GPlane",
           "url": "",
@@ -1842,7 +1843,7 @@
         "zh_CN": {
           "name": "texture-description",
           "title": "材质描述",
-          "version": "1.3.2+php85.1",
+          "version": "1.3.3+php85.1",
           "description": "允许用户为材质添加描述",
           "author": "Steven Qiu & GPlane",
           "url": "",
@@ -1865,7 +1866,7 @@
       "name": "texture-type-cast",
       "version": "0.4.0+php85.1",
       "filename": "texture-type-cast_0.4.0_php85.zip",
-      "sha256": "09ae3fd67e3848a4fe860ca0256b3f063f62c6d4cb34f7493d23e7652aba4b47",
+      "sha256": "7f4e05653b25c66a349953d8d143c95bc4e128fe477c4c96cbf7e6c6a3ba42c7",
       "metadata": {
         "en": {
           "name": "texture-type-cast",
@@ -1911,7 +1912,7 @@
       "name": "textures-aliyun-oss",
       "version": "2.0.6+php85.1",
       "filename": "textures-aliyun-oss_2.0.6_php85.zip",
-      "sha256": "7638ce442a481442661e0a0de5353a4116af267ecec15b491c80e674a895b456",
+      "sha256": "509fb6eba192076ef4ffa501cadd358ed14b0a54c7cecc20331a28736865d7ec",
       "metadata": {
         "en": {
           "name": "textures-aliyun-oss",
@@ -1959,7 +1960,7 @@
       "name": "textures-qcloud-cos",
       "version": "2.0.5+php85.1",
       "filename": "textures-qcloud-cos_2.0.5_php85.zip",
-      "sha256": "4b7ec34eb3b7588c593b12c447fed585400d64d3d47e023904c9c7e6f823986b",
+      "sha256": "dcda0c401d9bd7a9a43e62339e4d7abab0fe431f1155fe17ddf5548736ce0ce6",
       "metadata": {
         "en": {
           "name": "textures-qcloud-cos",
@@ -2007,7 +2008,7 @@
       "name": "textures-qiniu-storage",
       "version": "2.0.5+php85.1",
       "filename": "textures-qiniu-storage_2.0.5_php85.zip",
-      "sha256": "932ed88f9411c6dcaf425b8b1eb068c7fe46eccc634e85274dae54f2c831612a",
+      "sha256": "5e6401673c52a05d1673e9fee8f7d0966f937c4efd3119bd1d58dae2809469a8",
       "metadata": {
         "en": {
           "name": "textures-qiniu-storage",
@@ -2055,7 +2056,7 @@
       "name": "trust-proxies",
       "version": "0.1.3+php85.1",
       "filename": "trust-proxies_0.1.3_php85.zip",
-      "sha256": "47a99628b5871c2e93396f0cca6d020f2341904dc61cb5b0ac392751a4058f10",
+      "sha256": "0c7588df1b86fe5b3bdb7307ec8527b9589b4f3b236bf4c88beb2987069621a8",
       "metadata": {
         "en": {
           "name": "trust-proxies",
@@ -2099,7 +2100,7 @@
       "name": "two-factor",
       "version": "1.0.1",
       "filename": "two-factor_1.0.1_php85.zip",
-      "sha256": "f2ed62ddf147d9564fcc845e7baaed8c8540415f7ece470dadbccebee35e34cd",
+      "sha256": "f07f661ad2d21d3636981df1b909c57b24c92d204c5e68c49a2b20025d1749ee",
       "metadata": {
         "en": {
           "name": "two-factor",
@@ -2147,7 +2148,7 @@
       "name": "usm-api",
       "version": "1.2.3+php85.1",
       "filename": "usm-api_1.2.3_php85.zip",
-      "sha256": "5b105a398186892a7585267ef76da382b3d5b96d96c2442781eddc02afd73c3f",
+      "sha256": "f99b064663756b30860916174eacef196d07a1558966e1db1fda1e631b9805e0",
       "metadata": {
         "en": {
           "name": "usm-api",
@@ -2193,7 +2194,7 @@
       "name": "wecom-login",
       "version": "1.5.3",
       "filename": "wecom-login_1.5.3_php85.zip",
-      "sha256": "197e559fbd596a08da701118c116e1cbb4664b18d9a4e45c7bcdd1dc3b55a204",
+      "sha256": "7703f6c624189c5a81cd37ae8fcb92e9aeee6974e168fcf3fee4a749ae9abc82",
       "metadata": {
         "en": {
           "name": "wecom-login",
@@ -2241,7 +2242,7 @@
       "name": "yggdrasil-api",
       "version": "5.2.3+php85.1",
       "filename": "yggdrasil-api_5.2.3_php85.zip",
-      "sha256": "1faa0999390e80501733b3212eea0dfc1d77837ef5452ed7106e1620edb74013",
+      "sha256": "ad5f8e33029f6a30fda722cbb0d8eb173b49524ad66547b660bef2517214204c",
       "metadata": {
         "en": {
           "name": "yggdrasil-api",
@@ -2287,7 +2288,7 @@
       "name": "yggdrasil-connect",
       "version": "6.2.1+php85.1",
       "filename": "yggdrasil-connect_6.2.1_php85.zip",
-      "sha256": "e45151b2f5cdca8f284ef0dd0e6fe85a2ee9371eefd45b3dc4e70f2a4b0e161e",
+      "sha256": "e469e1b7431f2be3580f410667644ce0d9fc807e53242ce9ad4b336e5e33450d",
       "metadata": {
         "en": {
           "name": "yggdrasil-connect",

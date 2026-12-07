@@ -1,0 +1,1220 @@
+{
+  "version": 1,
+  "packages": [
+    {
+      "name": "204-for-unexisted-players",
+      "title": "返回 204",
+      "version": "0.1.4+php85.1",
+      "description": "对请求不存在的角色的 JSON Profile 返回 204",
+      "author": "GPlane",
+      "url": "",
+      "namespace": "Blessing\\NoContent",
+      "require": {
+        "blessing-skin-server": "^5|^6",
+        "php": "~8.5.0"
+      },
+      "enchants": {
+        "icon": {
+          "fa": "square-root-alt",
+          "bg": "indigo"
+        }
+      },
+      "dist": {
+        "url": "https://plugin.blessing.dreamcraft.eu.org/releases/20261207-patch/204-for-unexisted-players_0.1.4_php85.zip",
+        "shasum": "954a5b07edbd883272ccd1252b05398abb198f1c",
+        "sha256": "d4fc1c031368c39607c05dbe24a17162406690aeb1ca9f857381822590064b08"
+      }
+    },
+    {
+      "name": "authme-integration",
+      "version": "2.4.3+php85.1",
+      "title": "Authme 数据对接",
+      "description": "与 Authme 进行数据对接，让玩家可以使用皮肤站的账号密码登录游戏。",
+      "author": "printempw",
+      "url": "https://blessing.studio/",
+      "namespace": "Integration\\Authme",
+      "require": {
+        "blessing-skin-server": "^5|^6",
+        "single-player-limit": "^3.0.0",
+        "php": "~8.5.0"
+      },
+      "enchants": {
+        "icon": {
+          "fa": "key",
+          "bg": "maroon"
+        }
+      },
+      "dist": {
+        "url": "https://plugin.blessing.dreamcraft.eu.org/releases/20261207-patch/authme-integration_2.4.3_php85.zip",
+        "shasum": "fb0e19aaac40182ab4f19326266be7464ab4c5df",
+        "sha256": "7fd02ff638af11a41a977e51f00531bd4a6d24bed09cd6e3caa066c3eec45848"
+      }
+    },
+    {
+      "name": "batch-import",
+      "version": "4.1.2+php85.1",
+      "title": "批量导入",
+      "description": "批量导入材质至皮肤库。",
+      "author": "printempw",
+      "url": "https://blessing.studio/",
+      "namespace": "BatchImport",
+      "require": {
+        "blessing-skin-server": "^5|^6",
+        "php": "~8.5.0"
+      },
+      "enchants": {
+        "icon": {
+          "fa": "database",
+          "bg": "danger"
+        }
+      },
+      "dist": {
+        "url": "https://plugin.blessing.dreamcraft.eu.org/releases/20261207-patch/batch-import_4.1.2_php85.zip",
+        "shasum": "346b17ec50d9bac23d8a9787f0434189f6f109e6",
+        "sha256": "a228d73627c0114c044dccd22fff62c74fd0885ea3a24439580a999a5ff70301"
+      }
+    },
+    {
+      "name": "cdn-real-ip",
+      "version": "1.0.1",
+      "title": "CDN 真实客户端地址",
+      "description": "统一识别 CDN 与反向代理后的客户端 IP 和请求协议，支持多厂商、可信代理及请求诊断。",
+      "author": "DreamUniverse843",
+      "namespace": "Blessing\\CdnRealIp",
+      "license": "MIT",
+      "require": {
+        "blessing-skin-server": "^6.0.2",
+        "php": "~8.5.0"
+      },
+      "enchants": {
+        "config": "Configuration",
+        "icon": {
+          "fa": "network-wired",
+          "bg": "info"
+        }
+      },
+      "dist": {
+        "url": "https://plugin.blessing.dreamcraft.eu.org/releases/20261207-patch/cdn-real-ip_1.0.1_php85.zip",
+        "shasum": "465013c130f0a0a99559ee53cd5e8f6cda660e98",
+        "sha256": "ff0978e82f1c3f17e8e7414c07f028f2c01ee7021880e29fe1efd42543c202dd"
+      }
+    },
+    {
+      "name": "config-generator",
+      "version": "3.2.2+php85.1",
+      "title": "配置生成",
+      "description": "在用户中心添加自动生成皮肤 Mod 配置的页面。",
+      "author": "printempw",
+      "url": "https://blessing.studio/",
+      "namespace": "Blessing\\ConfigGenerator",
+      "require": {
+        "blessing-skin-server": "^5|^6",
+        "php": "~8.5.0"
+      },
+      "enchants": {
+        "config": "Configuration",
+        "icon": {
+          "fa": "code",
+          "bg": "success"
+        }
+      },
+      "dependencies": {
+        "highlight.js": "^11.7.0"
+      },
+      "devDependencies": {
+        "@types/highlight.js": "^9.12.4"
+      },
+      "dist": {
+        "url": "https://plugin.blessing.dreamcraft.eu.org/releases/20261207-patch/config-generator_3.2.2_php85.zip",
+        "shasum": "451823f55d210f176e74957aa6fa7d8ffb79f758",
+        "sha256": "0e68d6448fb903a2b70cafe1009fe18d12f6750bd1730591c2ded7e14d3238ab"
+      }
+    },
+    {
+      "name": "daily-luck",
+      "version": "1.2.3",
+      "title": "今日人品与千万别点",
+      "description": "仪表板每日人品与互动彩蛋，支持独立开关、自定义短评和趣味配色。",
+      "author": "DreamUniverse843",
+      "license": "MIT",
+      "namespace": "Blessing\\DailyLuck",
+      "require": {
+        "blessing-skin-server": "^6.0.2",
+        "php": "~8.5.0"
+      },
+      "enchants": {
+        "config": "Configuration",
+        "icon": {
+          "fa": "dice",
+          "bg": "info"
+        }
+      },
+      "dist": {
+        "url": "https://plugin.blessing.dreamcraft.eu.org/releases/20261207-patch/daily-luck_1.2.3_php85.zip",
+        "shasum": "a1fda0defbe8792427922d661191fcca1367b9f6",
+        "sha256": "05e62332bf6ba552e05fd0d2b0946242b431b0a9f9ab9c6f2f8c3c8b4dc5d9a8"
+      }
+    },
+    {
+      "name": "disable-registration",
+      "title": "关闭注册功能",
+      "version": "1.0.3+php85.1",
+      "description": "关闭注册功能",
+      "author": "GPlane",
+      "url": "https://gplane.win/",
+      "namespace": "Blessing\\DisableRegistration",
+      "require": {
+        "blessing-skin-server": "^5|^6",
+        "php": "~8.5.0"
+      },
+      "enchants": {
+        "icon": {
+          "bg": "danger",
+          "fa": "ban"
+        }
+      },
+      "dist": {
+        "url": "https://plugin.blessing.dreamcraft.eu.org/releases/20261207-patch/disable-registration_1.0.3_php85.zip",
+        "shasum": "15038a7a489088ffc70f60083397730a91015659",
+        "sha256": "e4b19113b651c2044b44596ddd7e9c543d623b73a15f2425b5397f89490bcd17"
+      }
+    },
+    {
+      "name": "embedded-comment",
+      "title": "嵌入第三方评论",
+      "version": "1.0.4+php85.1",
+      "description": "向材质详情页中嵌入第三方评论系统",
+      "author": "GPlane",
+      "url": "https://gplane.win",
+      "namespace": "Blessing\\EmbeddedComment",
+      "require": {
+        "blessing-skin-server": "^5|^6",
+        "php": "~8.5.0"
+      },
+      "enchants": {
+        "config": "Configuration",
+        "icon": {
+          "fa": "comment-dots",
+          "bg": "indigo"
+        }
+      },
+      "dist": {
+        "url": "https://plugin.blessing.dreamcraft.eu.org/releases/20261207-patch/embedded-comment_1.0.4_php85.zip",
+        "shasum": "2be8488c2d1256b58ba35c5ed9c1a44a44a6c596",
+        "sha256": "9497949366d60757d8c5484ee46c415ecda92ea06598ae3397e3434d0400e098"
+      }
+    },
+    {
+      "name": "eruda",
+      "version": "1.0.1+php85.1",
+      "title": "Eruda",
+      "description": "适用于移动端浏览器的开发者工具。",
+      "author": "Little_Qiu",
+      "namespace": "Eruda",
+      "require": {
+        "blessing-skin-server": "*",
+        "php": "~8.5.0"
+      },
+      "enchants": {
+        "icon": {
+          "fa": "toolbox",
+          "bg": "olive"
+        }
+      },
+      "dist": {
+        "url": "https://plugin.blessing.dreamcraft.eu.org/releases/20261207-patch/eruda_1.0.1_php85.zip",
+        "shasum": "dcefbdd17a820e2a23fa2ce63b790da48192220e",
+        "sha256": "10b73a3c79539221967ba80d7b8c4e6135d2ae23a4f50f63fcbbbf0229cfb7b3"
+      }
+    },
+    {
+      "name": "fast-login",
+      "title": "FastLogin",
+      "version": "0.1.3+php85.1",
+      "description": "当用户通过正版验证时向 FastLogin 增加一条记录",
+      "author": "GPlane",
+      "url": "https://gplane.win",
+      "namespace": "Blessing\\FastLogin",
+      "require": {
+        "blessing-skin-server": "^5|^6",
+        "mojang-verification": "^2.0",
+        "php": "~8.5.0"
+      },
+      "enchants": {
+        "icon": {
+          "bg": "green",
+          "fa": "sign-in-alt"
+        }
+      },
+      "dist": {
+        "url": "https://plugin.blessing.dreamcraft.eu.org/releases/20261207-patch/fast-login_0.1.3_php85.zip",
+        "shasum": "1ee45399ccbab1cb5d593d14058c7cc6bb4af0a1",
+        "sha256": "149448eb94c684eb62e4118a275b3ab91b80b8e98c0cac867e0e93c99137815a"
+      }
+    },
+    {
+      "name": "forum-integration",
+      "version": "4.1.1+php85.1",
+      "title": "论坛数据对接",
+      "description": "与 Discuz、Phpwind、Flarum 论坛程序进行数据对接，让玩家可以使用论坛的账号密码登录皮肤站，反之亦可。",
+      "author": "printempw",
+      "url": "https://blessing.studio/",
+      "namespace": "Integration\\Forum",
+      "config": "config.blade.php",
+      "require": {
+        "blessing-skin-server": ">=4.0.0",
+        "single-player-limit": ">=2.0.0",
+        "php": "~8.5.0"
+      },
+      "enchants": {
+        "icon": {
+          "fa": "sync",
+          "bg": "gray"
+        }
+      },
+      "dist": {
+        "url": "https://plugin.blessing.dreamcraft.eu.org/releases/20261207-patch/forum-integration_4.1.1_php85.zip",
+        "shasum": "4242269a1fdcc29c5f078dec2022ce6a062a9ff3",
+        "sha256": "64ef02e87b1f7df5ad1747ea8b928d076b6b1d0bde163d3ac6988b4be662c17d"
+      }
+    },
+    {
+      "name": "google-adsense",
+      "title": "Google Adsense",
+      "version": "0.0.1+php85.1",
+      "description": "为站点加入 Google Adsense 代码来投放广告。",
+      "author": "Big_Cake",
+      "url": "https://bigcake.cakemc.top/",
+      "namespace": "BigCake\\googleadsense",
+      "require": {
+        "blessing-skin-server": "^5|^6",
+        "php": "~8.5.0"
+      },
+      "enchants": {
+        "config": "Configuration",
+        "icon": {
+          "fa": "google",
+          "faType": "fab",
+          "bg": "success"
+        }
+      },
+      "dist": {
+        "url": "https://plugin.blessing.dreamcraft.eu.org/releases/20261207-patch/google-adsense_0.0.1_php85.zip",
+        "shasum": "93320457e34f9702913bd362394b83dfa6749b8c",
+        "sha256": "21402b5eecab5afb55630ff7a0d49f2d1dcd78fd0d6da403b273cf96cbd1eefc"
+      }
+    },
+    {
+      "name": "gravatar",
+      "title": "Gravatar",
+      "version": "0.1.3+php85.1",
+      "description": "Gravatar 支持",
+      "author": "GPlane",
+      "url": "https://gplane.win/",
+      "namespace": "Blessing\\Gravatar",
+      "require": {
+        "blessing-skin-server": "^5|^6",
+        "php": "~8.5.0"
+      },
+      "enchants": {
+        "icon": {
+          "fa": "user-check",
+          "bg": "primary"
+        }
+      },
+      "dist": {
+        "url": "https://plugin.blessing.dreamcraft.eu.org/releases/20261207-patch/gravatar_0.1.3_php85.zip",
+        "shasum": "34b89b924084e654af80ea4f8a8db64720914d22",
+        "sha256": "e6bf7409c6384f9d9573b28687e4e0c3451a0e5ac1ec7d53662978664f4d77fb"
+      }
+    },
+    {
+      "name": "gtag-js",
+      "title": "gtag.js",
+      "version": "0.1.2+php85.1",
+      "description": "用于 Google Analytics、Google Ads 等。",
+      "author": "GPlane",
+      "url": "https://gplane.win/",
+      "namespace": "Blessing\\Gtag",
+      "require": {
+        "blessing-skin-server": "^5|^6",
+        "php": "~8.5.0"
+      },
+      "enchants": {
+        "config": "Configuration",
+        "icon": {
+          "fa": "google",
+          "faType": "fab",
+          "bg": "orange"
+        }
+      },
+      "dist": {
+        "url": "https://plugin.blessing.dreamcraft.eu.org/releases/20261207-patch/gtag-js_0.1.2_php85.zip",
+        "shasum": "1b749ae0b62357c78469075555a4bfde287ac964",
+        "sha256": "63bec3d1bc81d2dbc43a515d1d3239e8a4fffc2a2d59bc4107bd7ad33da6287b"
+      }
+    },
+    {
+      "name": "hello-dolly",
+      "version": "1.3.0+php85.1",
+      "title": "你好多莉",
+      "description": "这不是普通的插件，它象征着一代人希望和热情，浓缩成Louis Armstrong的四个字：你好，多莉。在启用后，在您站点后台每个页面的右上角都可以看到一句来自《俏红娘》音乐剧的英文原版台词。",
+      "author": "Matt Mullenweg",
+      "url": "https://blessing.studio/",
+      "namespace": "HelloDolly",
+      "require": {
+        "blessing-skin-server": "*",
+        "php": "~8.5.0"
+      },
+      "enchants": {
+        "conflicts": {
+          "hitokoto": "*"
+        },
+        "icon": {
+          "fa": "quote-left",
+          "bg": "teal"
+        }
+      },
+      "dist": {
+        "url": "https://plugin.blessing.dreamcraft.eu.org/releases/20261207-patch/hello-dolly_1.3.0_php85.zip",
+        "shasum": "8c7b2e15bb806f60a86cabac4aa48f1243c61378",
+        "sha256": "126083cac045539bea8936f4bc5e8b21da630ff14a6b0864d5dd4ab4d6a3fc74"
+      }
+    },
+    {
+      "name": "hide-advanced-menu",
+      "title": "隐藏「高级功能」菜单",
+      "version": "1.0.1+php85.1",
+      "description": "隐藏左侧的「高级功能」菜单。",
+      "author": "GPlane",
+      "url": "https://gplane.win/",
+      "namespace": "Blessing\\HideAdvancedMenu",
+      "require": {
+        "blessing-skin-server": "^5|^6",
+        "php": "~8.5.0"
+      },
+      "enchants": {
+        "icon": {
+          "bg": "info",
+          "fa": "code-branch"
+        }
+      },
+      "dist": {
+        "url": "https://plugin.blessing.dreamcraft.eu.org/releases/20261207-patch/hide-advanced-menu_1.0.1_php85.zip",
+        "shasum": "dc4aa7ce6533d2b7607f9c46c4e46d07ebc0009a",
+        "sha256": "fda28e5d549ee3545dfd657d03aa5096fc5316609a7b4f1323026b4bec6e61e3"
+      }
+    },
+    {
+      "name": "hitokoto",
+      "version": "1.3.0+php85.1",
+      "title": "一言",
+      "description": "在用户中心和管理面板的右上角显示一言。",
+      "author": "Little_Qiu",
+      "url": "https://www.littleqiu.net",
+      "namespace": "Hitokoto",
+      "require": {
+        "blessing-skin-server": "*",
+        "php": "~8.5.0"
+      },
+      "enchants": {
+        "conflicts": {
+          "hello-dolly": "*"
+        },
+        "icon": {
+          "fa": "quote-right",
+          "bg": "teal"
+        }
+      },
+      "dist": {
+        "url": "https://plugin.blessing.dreamcraft.eu.org/releases/20261207-patch/hitokoto_1.3.0_php85.zip",
+        "shasum": "52f85803a050de789d420ad776c00f885e42c7d2",
+        "sha256": "48b5f29e7a8c4b4840776cca4e3135c55113cf58a5a18bc5a973983db56d616f"
+      }
+    },
+    {
+      "name": "insane-profile-cache",
+      "version": "4.0.3+php85.1",
+      "title": "Profile 文件缓存",
+      "description": "直接生成玩家 Profile 的文件缓存，交给 Nginx 处理，慎用。",
+      "author": "printempw",
+      "url": "https://blessing.studio/",
+      "namespace": "InsaneProfileCache",
+      "require": {
+        "blessing-skin-server": "^5|^6",
+        "php": "~8.5.0"
+      },
+      "enchants": {
+        "icon": {
+          "fa": "running",
+          "bg": "warning"
+        }
+      },
+      "dist": {
+        "url": "https://plugin.blessing.dreamcraft.eu.org/releases/20261207-patch/insane-profile-cache_4.0.3_php85.zip",
+        "shasum": "27c0d5b426abb1f653b1f6d07bd65beb418945e2",
+        "sha256": "3b84c67159a910a73a8b5f15f3bb9d751ac92592d6125c6ef0c527e748a68479"
+      }
+    },
+    {
+      "name": "insider",
+      "title": "使用预览版",
+      "description": "自动将 Blessing Skin 更新源切换到包含预览版的地址。",
+      "author": "GPlane",
+      "version": "1.0.2+php85.1",
+      "namespace": "Insider",
+      "require": {
+        "blessing-skin-server": ">=4.4.0",
+        "php": "~8.5.0"
+      },
+      "enchants": {
+        "icon": {
+          "fa": "spa",
+          "bg": "olive"
+        }
+      },
+      "dist": {
+        "url": "https://plugin.blessing.dreamcraft.eu.org/releases/20261207-patch/insider_1.0.2_php85.zip",
+        "shasum": "775bfbaa4d6d3c89db57aaa61e97b20c1198583e",
+        "sha256": "f195f8735208fbcf6e901c1216480207116e714c06253cb4a046e796f1b3a062"
+      }
+    },
+    {
+      "name": "invitation-codes",
+      "version": "3.1.3+php85.1",
+      "title": "注册邀请码",
+      "description": "在管理后台生成邀请码，只有持有邀请码才可以注册成为本站用户。",
+      "author": "printempw",
+      "url": "https://blessing.studio/",
+      "namespace": "InvitationCodes",
+      "require": {
+        "blessing-skin-server": "^5|^6",
+        "php": "~8.5.0"
+      },
+      "enchants": {
+        "icon": {
+          "fa": "phone",
+          "bg": "gray-dark"
+        }
+      },
+      "dist": {
+        "url": "https://plugin.blessing.dreamcraft.eu.org/releases/20261207-patch/invitation-codes_3.1.3_php85.zip",
+        "shasum": "a7e60239263f3ffd6615b5da7212ff9b3c291d11",
+        "sha256": "6d64e4eed389eddbe0e47bec94b780a97b0e03318ca59fffa31d3e5a7afa3db1"
+      }
+    },
+    {
+      "name": "legacy-api",
+      "title": "传统皮肤加载方式",
+      "version": "1.1.3+php85.1",
+      "description": "提供传统的皮肤加载方式，即直接访问角色名。",
+      "author": "GPlane",
+      "url": "https://gplane.win/",
+      "namespace": "Blessing\\Legacy",
+      "require": {
+        "blessing-skin-server": "^5|^6",
+        "php": "~8.5.0"
+      },
+      "enchants": {
+        "icon": {
+          "fa": "republican",
+          "bg": "purple"
+        }
+      },
+      "dist": {
+        "url": "https://plugin.blessing.dreamcraft.eu.org/releases/20261207-patch/legacy-api_1.1.3_php85.zip",
+        "shasum": "c48af321c449b416ef413e7d0cfd3b1c31751298",
+        "sha256": "dd1bdcc1252c3deb6dee1658806102084a2a19aebd7caea291491b0c4f79422c"
+      }
+    },
+    {
+      "name": "login-history",
+      "version": "1.2.1",
+      "title": "网页登录与 Yggdrasil 登录记录",
+      "description": "在高级功能中查询自己的网页登录、Yggdrasil 认证及角色入服记录，支持同一账号的多个角色。",
+      "author": "DreamUniverse843",
+      "license": "MIT",
+      "namespace": "Blessing\\LoginHistory",
+      "require": {
+        "blessing-skin-server": "^6.0.2",
+        "php": "~8.5.0"
+      },
+      "enchants": {
+        "config": "Configuration",
+        "icon": {
+          "fa": "history",
+          "bg": "info"
+        }
+      },
+      "dist": {
+        "url": "https://plugin.blessing.dreamcraft.eu.org/releases/20261207-patch/login-history_1.2.1_php85.zip",
+        "shasum": "e4651b2f77410227905b4fc530668b6d5ac3175e",
+        "sha256": "a352e0ad1d110f918b279c81657b8f5b63e161385aaaa37cd92e0c0a99247e54"
+      }
+    },
+    {
+      "name": "mojang-verification",
+      "version": "2.0.0+php85.1",
+      "title": "正版验证",
+      "description": "为拥有正版账号的用户提供验证、绑定。",
+      "author": "GPlane",
+      "namespace": "GPlane\\Mojang",
+      "require": {
+        "blessing-skin-server": "^5|^6",
+        "oauth": "^1.0.0",
+        "php": "~8.5.0"
+      },
+      "enchants": {
+        "config": "Configuration",
+        "icon": {
+          "fa": "dragon",
+          "bg": "fuchsia"
+        }
+      },
+      "dist": {
+        "url": "https://plugin.blessing.dreamcraft.eu.org/releases/20261207-patch/mojang-verification_2.0.0_php85.zip",
+        "shasum": "eae80014079ac51be1838a3c1375508423d40385",
+        "sha256": "0776943ff181f9fcc46d243256d437cb24d05f4e58d66a7c6498abc74bd554f8"
+      }
+    },
+    {
+      "name": "oauth",
+      "title": "OAuth 客户端核心",
+      "version": "1.0.6+php85.1",
+      "description": "OAuth 客户端核心插件",
+      "author": "GPlane",
+      "url": "https://gplane.win/",
+      "namespace": "Blessing\\OAuthCore",
+      "require": {
+        "blessing-skin-server": "^5|^6",
+        "php": "~8.5.0"
+      },
+      "enchants": {
+        "icon": {
+          "bg": "primary",
+          "fa": "box"
+        }
+      },
+      "dist": {
+        "url": "https://plugin.blessing.dreamcraft.eu.org/releases/20261207-patch/oauth_1.0.6_php85.zip",
+        "shasum": "58a4000c75565052a0bb44c1f1dce3dba7a23a9b",
+        "sha256": "63bff84eb8aa2634a645c5930db0db6661d0a44ddf49dca4adaf432e95fc3604"
+      }
+    },
+    {
+      "name": "oauth-github",
+      "title": "使用 GitHub 登录",
+      "version": "0.2.5+php85.1",
+      "description": "用 GitHub 账号来登录皮肤站",
+      "author": "GPlane",
+      "url": "https://gplane.win/",
+      "namespace": "Blessing\\OAuth\\GitHub",
+      "require": {
+        "blessing-skin-server": "^5|^6",
+        "oauth": "^1.0.0",
+        "php": "~8.5.0"
+      },
+      "enchants": {
+        "icon": {
+          "fa": "github",
+          "faType": "fab",
+          "bg": "success"
+        }
+      },
+      "dist": {
+        "url": "https://plugin.blessing.dreamcraft.eu.org/releases/20261207-patch/oauth-github_0.2.5_php85.zip",
+        "shasum": "c84ea7fd091676df288ed93e6af79a9df82d0f12",
+        "sha256": "f60e905eabcb3731b5fa1c94df53160667216cdf6b566e9f4ac5a73e6b100e4d"
+      }
+    },
+    {
+      "name": "oauth-google",
+      "title": "使用 Google 登录",
+      "version": "0.1.5+php85.1",
+      "description": "用 Google 账号来登录皮肤站",
+      "author": "GPlane",
+      "url": "https://gplane.win/",
+      "namespace": "Blessing\\OAuth\\Google",
+      "require": {
+        "blessing-skin-server": "^5|^6",
+        "oauth": "^1.0.0",
+        "php": "~8.5.0"
+      },
+      "enchants": {
+        "icon": {
+          "fa": "google",
+          "faType": "fab",
+          "bg": "lightblue"
+        }
+      },
+      "dist": {
+        "url": "https://plugin.blessing.dreamcraft.eu.org/releases/20261207-patch/oauth-google_0.1.5_php85.zip",
+        "shasum": "4bfc2304d21c307564649ff96a937b377999836f",
+        "sha256": "5e08a268e4bc1bc28727f05acdeb494904b4fe4016835c19f859bf38faf2c03b"
+      }
+    },
+    {
+      "name": "oauth-littleskin",
+      "title": "使用 LittleSkin 登录",
+      "version": "0.2.6+php85.1",
+      "description": "用 LittleSkin 账号来登录皮肤站",
+      "author": "Asnxthaony",
+      "url": "https://github.com/Asnxthaony",
+      "namespace": "Blessing\\OAuth\\LittleSkin",
+      "require": {
+        "blessing-skin-server": "^5|^6",
+        "oauth": "^1.0.0",
+        "php": "~8.5.0"
+      },
+      "enchants": {
+        "icon": {
+          "fa": "rocket",
+          "bg": "pink"
+        }
+      },
+      "dist": {
+        "url": "https://plugin.blessing.dreamcraft.eu.org/releases/20261207-patch/oauth-littleskin_0.2.6_php85.zip",
+        "shasum": "df186b47469fc4218a6beec9f67e4367c9972bcd",
+        "sha256": "cc32aeba921754ee58364d9b0c2bc36dc9df375f4f9c3acb2994ad3d60d6f6f0"
+      }
+    },
+    {
+      "name": "oauth-microsoft-live",
+      "title": "使用 Microsoft Live 登录",
+      "version": "0.2.6+php85.1",
+      "description": "通过 Microsoft Live 来登录皮肤站",
+      "author": "GPlane",
+      "url": "",
+      "namespace": "Blessing\\OAuth\\Live",
+      "require": {
+        "blessing-skin-server": "^5|^6",
+        "oauth": "^1.0.0",
+        "php": "~8.5.0"
+      },
+      "enchants": {
+        "icon": {
+          "fa": "microsoft",
+          "faType": "fab",
+          "bg": "primary"
+        }
+      },
+      "dist": {
+        "url": "https://plugin.blessing.dreamcraft.eu.org/releases/20261207-patch/oauth-microsoft-live_0.2.6_php85.zip",
+        "shasum": "a14e9833890d9a67491ec9bc09d71a2d4f5448b9",
+        "sha256": "ac6b53d0f0138e77c979fdf2234b566bb4e86187c98b66bcae1b09665625405d"
+      }
+    },
+    {
+      "name": "password-algorithm-transition",
+      "version": "2.2.1+php85.1",
+      "title": "密码算法切换",
+      "description": "将站点的密码算法进行渐进式的切换。",
+      "author": "GPlane",
+      "namespace": "GPlane\\PasswordTransition",
+      "require": {
+        "blessing-skin-server": "^5|^6",
+        "php": "~8.5.0"
+      },
+      "enchants": {
+        "config": "Configuration",
+        "icon": {
+          "fa": "star-of-life",
+          "bg": "lime"
+        }
+      },
+      "dist": {
+        "url": "https://plugin.blessing.dreamcraft.eu.org/releases/20261207-patch/password-algorithm-transition_2.2.1_php85.zip",
+        "shasum": "31b5e0adc36d42cf6bfc2536e04c0b93b986d7cb",
+        "sha256": "df5825f9e5b5b594569f550c9a094aee2c3f76eabc148370c7ec915e4e9c2640"
+      }
+    },
+    {
+      "name": "pray-for-kyoto-animation",
+      "version": "1.0.3+php85.1",
+      "title": "祈福京阿尼",
+      "description": "为京都动画第一工作室祈福。",
+      "author": "GPlane",
+      "namespace": "Pfka",
+      "require": {
+        "blessing-skin-server": "*",
+        "php": "~8.5.0"
+      },
+      "enchants": {
+        "icon": {
+          "fa": "pray",
+          "bg": "black"
+        }
+      },
+      "dist": {
+        "url": "https://plugin.blessing.dreamcraft.eu.org/releases/20261207-patch/pray-for-kyoto-animation_1.0.3_php85.zip",
+        "shasum": "41bef54f72be23e328b71a525e99e77fb4aa6235",
+        "sha256": "191498aeae7f68ca2c5fda4b4aa2111ae12e480893894647c6290a1a091423a9"
+      }
+    },
+    {
+      "name": "predis",
+      "title": "Predis",
+      "version": "1.0.1+php85.1",
+      "description": "设置 Redis 客户端为 Predis。",
+      "author": "GPlane",
+      "url": "https://gplane.win/",
+      "namespace": "Blessing\\Predis",
+      "require": {
+        "blessing-skin-server": "^5|^6",
+        "php": "~8.5.0"
+      },
+      "enchants": {
+        "icon": {
+          "fa": "memory",
+          "bg": "danger"
+        }
+      },
+      "dist": {
+        "url": "https://plugin.blessing.dreamcraft.eu.org/releases/20261207-patch/predis_1.0.1_php85.zip",
+        "shasum": "78ddff738b7dab7f16a70e4bbcadc7aff4595104",
+        "sha256": "28808e572160d1c3396a928e49a1a6230f36da86bba6e9d34f8bb4c6abe0e6b2"
+      }
+    },
+    {
+      "name": "purge-azure-global-cdn",
+      "version": "1.1.2+php85.1",
+      "title": "刷新 Azure 国际版 CDN",
+      "description": "当资源被更新时，自动刷新 Azure 国际版 CDN 的缓存。不适用于 Azure 中国版。",
+      "author": "Honoka Tech LTD(GB)",
+      "namespace": "Honoka\\PurgeAzureGlobalCdn",
+      "require": {
+        "blessing-skin-server": "^5|^6",
+        "php": "~8.5.0"
+      },
+      "enchants": {
+        "icon": {
+          "fa": "fire",
+          "bg": "blue"
+        }
+      },
+      "dist": {
+        "url": "https://plugin.blessing.dreamcraft.eu.org/releases/20261207-patch/purge-azure-global-cdn_1.1.2_php85.zip",
+        "shasum": "5f97bf2b41899a57ef36be5973491279b66811ab",
+        "sha256": "6caeff494fcdfffb3e6131cc137798beb90745832b748d3b9bb800a8c28de081"
+      }
+    },
+    {
+      "name": "refresh-ali-cdn",
+      "version": "1.0.1+php85.1",
+      "title": "刷新阿里云 CDN",
+      "description": "当角色信息被更新时，自动刷新阿里云 CDN 中的 JSON Profile。",
+      "author": "hank9999",
+      "namespace": "Hank9999\\RefreshAliCdn",
+      "require": {
+        "blessing-skin-server": "^5|^6",
+        "php": "~8.5.0"
+      },
+      "enchants": {
+        "icon": {
+          "fa": "fire",
+          "bg": "lime"
+        }
+      },
+      "dist": {
+        "url": "https://plugin.blessing.dreamcraft.eu.org/releases/20261207-patch/refresh-ali-cdn_1.0.1_php85.zip",
+        "shasum": "d0eb1e41b56a9b0406905f252676c10bc07d20bf",
+        "sha256": "c1b84043a1c1b54a6e85b3068aa368f15df5589fefa65e7142e3189353f5035d"
+      }
+    },
+    {
+      "name": "refresh-qcloud-cdn",
+      "version": "2.1.3+php85.1",
+      "title": "刷新腾讯云 CDN",
+      "description": "当角色信息被更新时，自动刷新 CDN 中的 JSON Profile。",
+      "author": "GPlane",
+      "namespace": "GPlane\\RefreshQcloudCdn",
+      "require": {
+        "blessing-skin-server": "^5|^6",
+        "php": "~8.5.0"
+      },
+      "enchants": {
+        "icon": {
+          "fa": "fire",
+          "bg": "orange"
+        }
+      },
+      "dist": {
+        "url": "https://plugin.blessing.dreamcraft.eu.org/releases/20261207-patch/refresh-qcloud-cdn_2.1.3_php85.zip",
+        "shasum": "d09173aa1c5506752b3518d2e7e1ec5b637340c4",
+        "sha256": "f28bded2cbdf0fb0741c144184e73f049e4416fee63b56d8c6d085461362a321"
+      }
+    },
+    {
+      "name": "remote-addr",
+      "title": "Remote Addr",
+      "version": "0.1.1+php85.1",
+      "description": "通过 `REMOTE_ADDR` 来获取 IP。使用负载均衡或反向代理的网站请不要使用。",
+      "author": "GPlane",
+      "url": "https://gplane.win/",
+      "namespace": "Blessing\\RemoteAddr",
+      "require": {
+        "blessing-skin-server": "^5|^6",
+        "php": "~8.5.0"
+      },
+      "enchants": {
+        "icon": {
+          "fa": "ethernet",
+          "bg": "indigo"
+        }
+      },
+      "dist": {
+        "url": "https://plugin.blessing.dreamcraft.eu.org/releases/20261207-patch/remote-addr_0.1.1_php85.zip",
+        "shasum": "4b5a6ff4235297864fe5134707f4fa5dde2dbfa7",
+        "sha256": "ca9950ac5864cf56f0c332125bcc01573417a5b8e83afc7b920f050557d064ac"
+      }
+    },
+    {
+      "name": "restricted-email-domains",
+      "title": "邮箱域名限制",
+      "version": "0.3.1+php85.1",
+      "description": "限制用户注册时所使用的邮箱",
+      "author": "GPlane",
+      "url": "https://gplane.win/",
+      "namespace": "Blessing\\RestrictedEmailDomains",
+      "require": {
+        "blessing-skin-server": "^5|^6",
+        "php": "~8.5.0"
+      },
+      "enchants": {
+        "config": "ConfigController",
+        "icon": {
+          "bg": "purple",
+          "fa": "at"
+        }
+      },
+      "dependencies": {
+        "nanoid": "^5.1.16"
+      },
+      "dist": {
+        "url": "https://plugin.blessing.dreamcraft.eu.org/releases/20261207-patch/restricted-email-domains_0.3.1_php85.zip",
+        "shasum": "c8f31e00d4915b9d9ed9a98c2940ff5b691bff7e",
+        "sha256": "b326f02c1fff3232257a2d38832d7af0d02d53b6a2bf926b6356197610233698"
+      }
+    },
+    {
+      "name": "share-registration-link",
+      "version": "2.0.3+php85.1",
+      "title": "分享注册链接",
+      "description": "允许用户分享注册链接并获得积分",
+      "author": "GPlane",
+      "namespace": "GPlane\\ShareRegistrationLink",
+      "require": {
+        "blessing-skin-server": "^5|^6",
+        "php": "~8.5.0"
+      },
+      "enchants": {
+        "config": "GPlane\\ShareRegistrationLink\\Configuration",
+        "icon": {
+          "fa": "share-alt",
+          "bg": "info"
+        }
+      },
+      "dist": {
+        "url": "https://plugin.blessing.dreamcraft.eu.org/releases/20261207-patch/share-registration-link_2.0.3_php85.zip",
+        "shasum": "04e3449473535ffe0bfba6d85de49fade98b25a1",
+        "sha256": "62bb4bf74ab84ac6abbb3ecaef1349f5e6f96b890f04bbf061852a59d603ea4b"
+      }
+    },
+    {
+      "name": "single-player-limit",
+      "version": "3.0.5+php85.1",
+      "title": "单角色限制",
+      "description": "限制一个用户至多只能拥有一个角色。",
+      "author": "GPlane",
+      "url": "https://gplane.win/",
+      "namespace": "SinglePlayerLimit",
+      "require": {
+        "blessing-skin-server": "^5|^6",
+        "php": "~8.5.0"
+      },
+      "enchants": {
+        "icon": {
+          "fa": "user-lock",
+          "bg": "yellow"
+        }
+      },
+      "dist": {
+        "url": "https://plugin.blessing.dreamcraft.eu.org/releases/20261207-patch/single-player-limit_3.0.5_php85.zip",
+        "shasum": "8f905d35305d53a5960e01fb2ca3da6f08399bf8",
+        "sha256": "3c7d0cdf0fd57ab1da9e570d0ee17dd0981fd8e03978334cdd094e48ca643d83"
+      }
+    },
+    {
+      "name": "texture-description",
+      "title": "材质描述",
+      "version": "1.3.3+php85.1",
+      "description": "允许用户为材质添加描述",
+      "author": "Steven Qiu & GPlane",
+      "url": "",
+      "namespace": "Blessing\\TextureDescription",
+      "require": {
+        "blessing-skin-server": "^5|^6",
+        "php": "~8.5.0"
+      },
+      "enchants": {
+        "config": "Controllers\\ConfigController",
+        "icon": {
+          "bg": "olive",
+          "fa": "file-invoice"
+        }
+      },
+      "dist": {
+        "url": "https://plugin.blessing.dreamcraft.eu.org/releases/20261207-patch/texture-description_1.3.3_php85.zip",
+        "shasum": "4df25d33346cdd46fb6c149dead6e8f9fc9c4dab",
+        "sha256": "244112d9c05db03bca6c1c835df8835e5cf8d757f42382a5167d0ef60b215161"
+      }
+    },
+    {
+      "name": "texture-type-cast",
+      "title": "材质类型强制转换",
+      "version": "0.4.0+php85.1",
+      "description": "强制对全站的材质进行材质类型修改",
+      "author": "GPlane",
+      "url": "https://gplane.win/",
+      "namespace": "Blessing\\TextureTypeCast",
+      "require": {
+        "blessing-skin-server": "^6",
+        "php": "~8.5.0"
+      },
+      "enchants": {
+        "icon": {
+          "bg": "danger",
+          "fa": "file-signature"
+        }
+      },
+      "dist": {
+        "url": "https://plugin.blessing.dreamcraft.eu.org/releases/20261207-patch/texture-type-cast_0.4.0_php85.zip",
+        "shasum": "982ad8089bf3d6d8ab6178a528ea3cb07185d246",
+        "sha256": "7f4e05653b25c66a349953d8d143c95bc4e128fe477c4c96cbf7e6c6a3ba42c7"
+      }
+    },
+    {
+      "name": "textures-aliyun-oss",
+      "version": "2.0.6+php85.1",
+      "title": "阿里云对象存储 OSS",
+      "description": "将用户上传的材质存储文件至阿里云 OSS 中。",
+      "author": "printempw",
+      "url": "https://blessing.studio/",
+      "namespace": "TextureAliyunOSS",
+      "config": "config.blade.php",
+      "require": {
+        "blessing-skin-server": "^4|^5|^6",
+        "php": "~8.5.0"
+      },
+      "enchants": {
+        "icon": {
+          "fa": "spider",
+          "bg": "danger"
+        }
+      },
+      "dist": {
+        "url": "https://plugin.blessing.dreamcraft.eu.org/releases/20261207-patch/textures-aliyun-oss_2.0.6_php85.zip",
+        "shasum": "8efa103ea95a124fcad3a9cfed8c34acfc4f850c",
+        "sha256": "509fb6eba192076ef4ffa501cadd358ed14b0a54c7cecc20331a28736865d7ec"
+      }
+    },
+    {
+      "name": "textures-qcloud-cos",
+      "version": "2.0.5+php85.1",
+      "title": "腾讯云对象存储 COS",
+      "description": "将用户上传的材质存储文件至腾讯云 COS 中。仅支持 COS v5。",
+      "author": "printempw",
+      "url": "https://blessing.studio/",
+      "namespace": "TextureQcloudCOS",
+      "config": "config.blade.php",
+      "require": {
+        "blessing-skin-server": "^4|^5|^6",
+        "php": "~8.5.0"
+      },
+      "enchants": {
+        "icon": {
+          "fa": "subway",
+          "bg": "teal"
+        }
+      },
+      "dist": {
+        "url": "https://plugin.blessing.dreamcraft.eu.org/releases/20261207-patch/textures-qcloud-cos_2.0.5_php85.zip",
+        "shasum": "49a2314a86dd0a6a91d9cdb55b21d7bc9f1d8f45",
+        "sha256": "dcda0c401d9bd7a9a43e62339e4d7abab0fe431f1155fe17ddf5548736ce0ce6"
+      }
+    },
+    {
+      "name": "textures-qiniu-storage",
+      "version": "2.0.5+php85.1",
+      "title": "七牛云存储",
+      "description": "将用户上传的材质存储文件至七牛云存储中。",
+      "author": "printempw",
+      "url": "https://blessing.studio/",
+      "namespace": "TextureQiniuStorage",
+      "config": "config.blade.php",
+      "require": {
+        "blessing-skin-server": "^4|^5|^6",
+        "php": "~8.5.0"
+      },
+      "enchants": {
+        "icon": {
+          "fa": "radiation",
+          "bg": "purple"
+        }
+      },
+      "dist": {
+        "url": "https://plugin.blessing.dreamcraft.eu.org/releases/20261207-patch/textures-qiniu-storage_2.0.5_php85.zip",
+        "shasum": "77f3b6f714ea2285af7dd8cd0714eb58074a137c",
+        "sha256": "5e6401673c52a05d1673e9fee8f7d0966f937c4efd3119bd1d58dae2809469a8"
+      }
+    },
+    {
+      "name": "trust-proxies",
+      "version": "0.1.3+php85.1",
+      "title": "代理信任",
+      "description": "当站点使用负载均衡并开启 SSL 时，若遇到 URL 问题，可尝试安装并开启此插件。",
+      "author": "GPlane",
+      "namespace": "GPlane\\TrustProxies",
+      "require": {
+        "blessing-skin-server": "^4.2.0|^5|^6",
+        "php": "~8.5.0"
+      },
+      "enchants": {
+        "icon": {
+          "fa": "torii-gate",
+          "bg": "maroon"
+        }
+      },
+      "dist": {
+        "url": "https://plugin.blessing.dreamcraft.eu.org/releases/20261207-patch/trust-proxies_0.1.3_php85.zip",
+        "shasum": "cad981df1e088a8e9071edd8855d07977690355b",
+        "sha256": "0c7588df1b86fe5b3bdb7307ec8527b9589b4f3b236bf4c88beb2987069621a8"
+      }
+    },
+    {
+      "name": "two-factor",
+      "version": "1.0.1",
+      "title": "两步验证",
+      "description": "使用验证器验证码与通行密钥保护账号，支持通行密钥直接登录。",
+      "author": "DreamUniverse843",
+      "namespace": "Blessing\\TwoFactor",
+      "license": "MIT",
+      "require": {
+        "blessing-skin-server": "^6.0.2",
+        "php": "~8.5.0"
+      },
+      "enchants": {
+        "config": "Configuration",
+        "icon": {
+          "fa": "shield-alt",
+          "bg": "info"
+        }
+      },
+      "dist": {
+        "url": "https://plugin.blessing.dreamcraft.eu.org/releases/20261207-patch/two-factor_1.0.1_php85.zip",
+        "shasum": "b0b4f896986c17bd04f63e3c43a1b6f55991a6d2",
+        "sha256": "f07f661ad2d21d3636981df1b909c57b24c92d204c5e68c49a2b20025d1749ee"
+      }
+    },
+    {
+      "name": "usm-api",
+      "title": "Universal Skin API",
+      "version": "1.2.3+php85.1",
+      "description": "Universal Skin Mod API",
+      "author": "GPlane",
+      "url": "https://gplane.win",
+      "namespace": "Blessing\\Usm",
+      "require": {
+        "blessing-skin-server": "^5|^6",
+        "php": "~8.5.0"
+      },
+      "enchants": {
+        "icon": {
+          "fa": "underline",
+          "bg": "success"
+        }
+      },
+      "dist": {
+        "url": "https://plugin.blessing.dreamcraft.eu.org/releases/20261207-patch/usm-api_1.2.3_php85.zip",
+        "shasum": "e99e31808ff50463537eaed12dc890d6a8d9e1d5",
+        "sha256": "f99b064663756b30860916174eacef196d07a1558966e1db1fda1e631b9805e0"
+      }
+    },
+    {
+      "name": "wecom-login",
+      "version": "1.5.3",
+      "title": "企业微信登录与绑定",
+      "description": "通过企业微信自建应用扫码登录，支持账号自助绑定、解绑和登录消息通知。",
+      "author": "DreamUniverse843",
+      "namespace": "Blessing\\WeCom",
+      "require": {
+        "blessing-skin-server": "^6.0.2",
+        "php": "~8.5.0"
+      },
+      "enchants": {
+        "config": "Configuration",
+        "icon": {
+          "fa": "building",
+          "bg": "success"
+        }
+      },
+      "license": "MIT",
+      "dist": {
+        "url": "https://plugin.blessing.dreamcraft.eu.org/releases/20261207-patch/wecom-login_1.5.3_php85.zip",
+        "shasum": "230ceeea6ece1fa7142787ad6680350c5e12303b",
+        "sha256": "7703f6c624189c5a81cd37ae8fcb92e9aeee6974e168fcf3fee4a749ae9abc82"
+      }
+    },
+    {
+      "name": "yggdrasil-api",
+      "version": "5.2.3+php85.1",
+      "title": "Yggdrasil API",
+      "description": "Yggdrasil API + authlib-injector = ✨",
+      "author": "printempw",
+      "namespace": "Yggdrasil",
+      "require": {
+        "blessing-skin-server": "^6",
+        "php": "~8.5.0"
+      },
+      "enchants": {
+        "config": "Controllers\\ConfigController",
+        "icon": {
+          "fa": "khanda",
+          "bg": "info"
+        }
+      },
+      "dist": {
+        "url": "https://plugin.blessing.dreamcraft.eu.org/releases/20261207-patch/yggdrasil-api_5.2.3_php85.zip",
+        "shasum": "d70fe1349e1dcd5485bd32b73834e152ec16e160",
+        "sha256": "ad5f8e33029f6a30fda722cbb0d8eb173b49524ad66547b660bef2517214204c"
+      }
+    },
+    {
+      "name": "yggdrasil-connect",
+      "version": "6.2.1+php85.1",
+      "title": "Yggdrasil Connect",
+      "description": "重构版 Yggdrasil API 插件，修复了大量 Bug，添加了 Yggdrasil Connect 支持。使用之前请阅读插件 README。",
+      "author": "LittleSkin",
+      "namespace": "LittleSkin\\YggdrasilConnect",
+      "require": {
+        "blessing-skin-server": "^6",
+        "php": "~8.5.0"
+      },
+      "enchants": {
+        "config": "Controllers\\ConfigController",
+        "icon": {
+          "fa": "khanda",
+          "bg": "blue"
+        },
+        "conflicts": {
+          "yggdrasil-api": "*"
+        }
+      },
+      "dist": {
+        "url": "https://plugin.blessing.dreamcraft.eu.org/releases/20261207-patch/yggdrasil-connect_6.2.1_php85.zip",
+        "shasum": "92cae1118bec226b4e1480c6f05712d35de3f9e2",
+        "sha256": "e469e1b7431f2be3580f410667644ce0d9fc807e53242ce9ad4b336e5e33450d"
+      }
+    }
+  ]
+}
