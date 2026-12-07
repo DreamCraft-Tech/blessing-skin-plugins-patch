@@ -12,7 +12,7 @@ class ReleaseTest(unittest.TestCase):
   for name in (['server'] if kind=='server' else ['one','two']):
    f=self.root/(name+'.zip');f.write_bytes(b'package');rows.append({'name':name,'version':'1.0.0','filename':f.name,'sha256':hashlib.sha256(f.read_bytes()).hexdigest()})
   for row in rows:row['metadata']={locale:{'name':row['name'],'version':row['version'],'title':row['name'],'description':'A plugin','author':'Author','require':{'php':'~8.5.0'}} for locale in ['en','zh_CN']}
-  data={'version':'1.0.0','commit':'a'*40,'catalog_sha256':'catalog-test','packages':rows};(self.root/'manifest.json').write_text(json.dumps(data))
+  data={'version':'1.0.0','commit':'a'*40,'catalog_sha256':'catalog-test','build_inputs_sha256':'build-inputs-test','packages':rows};(self.root/'manifest.json').write_text(json.dumps(data))
   (self.root/'SHA256SUMS').write_text(''.join(hashlib.sha256(f.read_bytes()).hexdigest()+'  '+f.name+'\n' for f in self.root.iterdir() if f.name!='SHA256SUMS'))
   return data
  def fake(self,*args,**kw):
@@ -47,7 +47,7 @@ class ReleaseTest(unittest.TestCase):
   with patch.object(release,'gh',return_value='{"isDraft":false,"targetCommitish":"old"}') as gh:release.publish(self.root,'server');self.assertEqual(gh.call_count,2);self.assertEqual(gh.call_args.args,('release','edit','v1.0.0','--repo','DreamCraft-Tech/test','--title','Release 1.0.0'))
  def test_unchanged_plugin_catalog_skips_release(self):
   self.assets('plugins')
-  def fake(*args,**kw):return '[{"tagName":"plugins-old","isDraft":false,"isPrerelease":false}]' if args[1]=='list' else '{"body":"Catalog-SHA256: catalog-test\\nRegistry-Spec: 1"}'
+  def fake(*args,**kw):return '[{"tagName":"plugins-old","isDraft":false,"isPrerelease":false}]' if args[1]=='list' else '{"body":"Catalog-SHA256: catalog-test\\nRegistry-Spec: 1\\nBuild-Inputs-SHA256: build-inputs-test"}'
   with patch.object(release,'gh',side_effect=fake) as gh:release.publish(self.root,'plugins');self.assertEqual(gh.call_count,2)
  def test_plugins_upload_every_individual_package_without_bundle(self):
   self.assets('plugins')
@@ -75,7 +75,7 @@ class ReleaseTest(unittest.TestCase):
   create=next(x for x in self.calls if x[1]=='create');self.assertEqual(create[2],'20261024-patch');self.assertEqual(create[create.index('--title')+1],create[2])
  def test_new_plugin_tag_catalog_skips_duplicate_release(self):
   self.assets('plugins')
-  def fake(*args,**kw):return '[{"tagName":"20261024-patch-2","isDraft":false,"isPrerelease":false}]' if args[1]=='list' else '{"body":"Catalog-SHA256: catalog-test\\nRegistry-Spec: 1"}'
+  def fake(*args,**kw):return '[{"tagName":"20261024-patch-2","isDraft":false,"isPrerelease":false}]' if args[1]=='list' else '{"body":"Catalog-SHA256: catalog-test\\nRegistry-Spec: 1\\nBuild-Inputs-SHA256: build-inputs-test"}'
   with patch.object(release,'gh',side_effect=fake) as gh:release.publish(self.root,'plugins');self.assertEqual(gh.call_count,2)
  def test_server_feed_matches_original_protocol_and_complete_zip(self):
   data=self.assets()
@@ -89,6 +89,15 @@ class ReleaseTest(unittest.TestCase):
    feed=json.loads((self.root/('registry_'+locale+'.json')).read_text());self.assertEqual(feed['version'],1);self.assertEqual(len(feed['packages']),2)
    for row in feed['packages']:self.assertEqual(row['require'],{'php':'~8.5.0'});self.assertIn('/20261025-patch/',row['dist']['url']);self.assertEqual(len(row['dist']['shasum']),40);self.assertEqual(len(row['dist']['sha256']),64)
   release.validate_assets(self.root)
+ def test_changed_build_inputs_publish_even_with_same_plugin_versions(self):
+  self.assets('plugins')
+  def fake(*args,**kw):
+   if args[1]=='list':return '[{"tagName":"20261207-patch","isDraft":false,"isPrerelease":false}]'
+   if args[-1]=='body':return '{"body":"Catalog-SHA256: catalog-test\\nRegistry-Spec: 1\\nBuild-Inputs-SHA256: old-build-inputs"}'
+   return self.fake(*args,**kw)
+  with patch.object(release,'gh',side_effect=fake):release.publish(self.root,'plugins')
+  self.assertTrue(any(call[1]=='create' for call in self.calls))
+  self.assertIn('Build-Inputs-SHA256: build-inputs-test',(self.root.parent/'release-notes.md').read_text())
  def test_legacy_catalog_is_republished_to_introduce_registry(self):
   self.assets('plugins')
   def fake(*args,**kw):

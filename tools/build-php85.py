@@ -16,6 +16,7 @@ composer=shutil.which(a.composer) or str(Path(a.composer).resolve())
 def run(cmd,cwd=repo):subprocess.run(cmd,cwd=cwd,check=True)
 run([php,'-r','exit(PHP_VERSION_ID >= 80500 && PHP_VERSION_ID < 80600 ? 0 : 1);'])
 run([a.pnpm,'install','--frozen-lockfile'])
+run([a.pnpm,'audit','--audit-level','high'])
 run([a.pnpm,'build'])
 run([a.pnpm,'lint'])
 run([a.pnpm,'exec','jest','--runInBand'])
@@ -52,7 +53,12 @@ for row in entries:row['metadata']=metadata[row['name']]
 entries.sort(key=lambda row:row['name'])
 assert len(entries)==len(list((repo/'plugins').glob('*/package.json'))),'Every plugin must be built'
 catalog=hashlib.sha256(json.dumps({row['name']:row['version'] for row in entries},sort_keys=True).encode()).hexdigest()
-manifest={'commit':os.environ.get('GITHUB_SHA') or subprocess.check_output(['git','rev-parse','HEAD'],cwd=repo,text=True).strip(),'php':'8.5','catalog_sha256':catalog,'packages':entries}
+inputs=hashlib.sha256();records=[]
+for source in [repo/'package.json',repo/'pnpm-lock.yaml',repo/'rollup.config.ts',repo/'tsconfig.json',*stage.glob('*/composer.json'),*stage.glob('*/composer.lock')]:
+ label=('php/'+source.relative_to(stage).as_posix()) if source.is_relative_to(stage) else ('js/'+source.relative_to(repo).as_posix())
+ records.append((label,source.read_bytes()))
+for label,contents in sorted(records):inputs.update(label.encode()+b'\0'+contents+b'\0')
+manifest={'build_inputs_sha256':inputs.hexdigest(),'commit':os.environ.get('GITHUB_SHA') or subprocess.check_output(['git','rev-parse','HEAD'],cwd=repo,text=True).strip(),'php':'8.5','catalog_sha256':catalog,'packages':entries}
 (packages/'manifest.json').write_text(json.dumps(manifest,ensure_ascii=False,indent=2)+'\n')
 (packages/'SHA256SUMS').write_text(''.join(hashlib.sha256(f.read_bytes()).hexdigest()+'  '+f.name+'\n' for f in sorted(packages.iterdir()) if f.is_file() and f.name!='SHA256SUMS'))
 print(packages)

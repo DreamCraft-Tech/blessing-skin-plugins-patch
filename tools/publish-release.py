@@ -78,7 +78,8 @@ def publish(directory,kind):
         previous=next((r for r in json.loads(current) if not r['isDraft'] and not r['isPrerelease'] and (r['tagName'].startswith('plugins-') or re.fullmatch(r'[0-9]{8}-patch(?:-[2-9][0-9]*|-[1-9][0-9]+)?',r['tagName']))),None)
         if previous and os.environ.get('FORCE_RELEASE')!='true':
             body=json.loads(gh('release','view',previous['tagName'],'--repo',repo,'--json','body'))['body']
-            if 'Catalog-SHA256: '+data['catalog_sha256'] in body and 'Registry-Spec: 1' in body:
+            if ('Catalog-SHA256: '+data['catalog_sha256'] in body and 'Registry-Spec: 1' in body
+                    and data.get('build_inputs_sha256') and 'Build-Inputs-SHA256: '+data['build_inputs_sha256'] in body):
                 print('Plugin versions unchanged; release skipped.');return
         tag,existing=plugin_release_name(repo,sha)
         title=tag
@@ -94,10 +95,13 @@ def publish(directory,kind):
     if kind=='server':
         body='完整 PHP 8.5 运行包，包含生产 Composer 依赖与已构建前端，可在站点“检查更新”页面上传升级。\n\n'
     else:
-        body='每个 ZIP 对应一个可单独安装的插件，按站点需要选择下载。\n\n| 插件 | 版本 | 安装包 |\n| --- | --- | --- |\n'
+        changelog=Path(__file__).resolve().parents[1]/'RELEASE-NOTES.md'
+        body=(changelog.read_text().strip()+'\n\n') if changelog.exists() else ''
+        body+='每个 ZIP 对应一个可单独安装的插件，按站点需要选择下载。\n\n| 插件 | 版本 | 安装包 |\n| --- | --- | --- |\n'
         for row in data['packages']:
             body+=f"| {row['name']} | {row['version']} | [{row['filename']}](https://github.com/{repo}/releases/download/{tag}/{row['filename']}) |\n"
         body+='\nCatalog-SHA256: '+data['catalog_sha256']+'\nRegistry-Spec: 1\n'
+        if data.get('build_inputs_sha256'):body+='Build-Inputs-SHA256: '+data['build_inputs_sha256']+'\n'
     body+='\n源码提交：`'+sha+'`。文件校验值见 SHA256SUMS，版本清单见 manifest.json。\n'
     notes.write_text(body)
     if not existing:gh('release','create',tag,'--repo',repo,'--target',sha,'--title',title,'--notes-file',str(notes),'--draft')

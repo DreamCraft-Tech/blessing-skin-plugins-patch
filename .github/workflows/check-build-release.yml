@@ -53,6 +53,8 @@ jobs:
           python3 tools/check-source.py
           python3 tools/check-cve-build-dependencies.py --lockfile pnpm-lock.yaml
           python3 -m unittest discover -s tools/tests -v
+      - name: Critical and high dependency audit
+        run: pnpm audit --audit-level high
       - name: Build all independent plugin packages
         run: python3 tools/build-php85.py --output build-php85
       - name: Custom plugin integration tests

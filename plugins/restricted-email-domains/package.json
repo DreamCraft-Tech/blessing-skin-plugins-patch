@@ -1,7 +1,7 @@
 {
   "name": "restricted-email-domains",
   "title": "Blessing\\RestrictedEmailDomains::general.title",
-  "version": "0.3.0+php85.1",
+  "version": "0.3.1+php85.1",
   "description": "Blessing\\RestrictedEmailDomains::general.description",
   "author": "GPlane",
   "url": "https://gplane.win/",
@@ -18,6 +18,6 @@
     }
   },
   "dependencies": {
-    "nanoid": "^4.0.0"
+    "nanoid": "^5.1.16"
   }
 }

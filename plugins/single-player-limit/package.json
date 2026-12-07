@@ -1,6 +1,6 @@
 {
   "name": "single-player-limit",
-  "version": "3.0.4+php85.1",
+  "version": "3.0.5+php85.1",
   "title": "SinglePlayerLimit::general.title",
   "description": "SinglePlayerLimit::general.description",
   "author": "GPlane",
