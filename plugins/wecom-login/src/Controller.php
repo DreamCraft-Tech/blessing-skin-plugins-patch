@@ -88,6 +88,7 @@ final class Controller extends \Illuminate\Routing\Controller
         return view('Blessing\\WeCom::account', [
             'binding' => $binding,
             'notification_mode' => $binding ? NotificationPolicy::mode($binding) : 'off',
+            'global_city' => app(CityResolver::class)->endpoint() !== '',
             'geo_ready' => app(IpLocation::class)->ready(),
             'ready' => $this->settings->ready(),
             'notifications_enabled' => $this->settings->notificationsEnabled(),

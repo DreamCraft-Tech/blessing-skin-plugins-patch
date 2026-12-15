@@ -36,6 +36,7 @@
       <p class="mb-2">加载状态：<span id="wecom-geo-loading" class="spinner-border spinner-border-sm text-success mr-1" aria-hidden="true"></span><span id="wecom-geo-status" role="status" aria-live="polite">读取中…</span></p>
       <p class="mb-2">最后更新时间：<span id="wecom-geo-updated">{{ geo_database.updated_at_label }}</span></p>
       <p>本地 IP 城市库：<strong id="wecom-geo-ready">{{ geo_ready ? '已准备' : '待更新' }}</strong>。宽松模式同时使用本地库与 ipwho.is 在线校验。</p>
+      <p>全球城市解析：{% if global_city %}已配置。登录地坐标将交给指定服务核对，解析失败时发送确认提醒。{% else %}未配置。中国大陆使用内置区划索引，境外按国家和距离判断。可通过 WECOM_CITY_REVERSE_URL 配置兼容 Nominatim 的 HTTPS 服务。{% endif %}</p>
       <div id="wecom-geo-panel" data-base="{{ url('admin/wecom/geoip') }}">
         <button type="button" id="wecom-geo-start" class="btn btn-outline-success">下载 / 更新城市库</button>
         <button type="button" id="wecom-geo-pause" class="btn btn-outline-secondary" hidden>暂停</button>

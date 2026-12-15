@@ -10,7 +10,7 @@ Blessing Skin PHP 8.5 插件集合，基于上游 bs-community/blessing-skin-plu
 
 | 目录 | 当前版本 | 功能 |
 | --- | --- | --- |
-| plugins/wecom-login | 1.5.3 | 企业微信登录、绑定及登录通知 |
+| plugins/wecom-login | 1.5.4 | 企业微信登录、绑定及登录通知 |
 | plugins/login-history | 1.2.1 | 用户与管理员登录、认证和入服记录 |
 | plugins/two-factor | 1.0.1 | TOTP、通行密钥及两步验证策略 |
 | plugins/cdn-real-ip | 1.0.1 | 多厂商 CDN 客户端 IP 与协议识别 |

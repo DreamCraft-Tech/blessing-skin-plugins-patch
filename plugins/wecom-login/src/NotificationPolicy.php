@@ -25,10 +25,17 @@ final class NotificationPolicy
             || abs((float) $baseline['latitude']) > 90 || abs((float) $baseline['longitude']) > 180) {
             return ['send' => true, 'point' => $point, 'reason' => '首次定位，建立登录地基准'];
         }
-        if ($point['country'] === 'CN' && $baseline['country'] === 'CN') {
-            if (empty($point['city']) || empty($baseline['city'])) {return ['send' => true, 'point' => $point, 'reason' => '城市信息缺失，提醒确认'];}
-            $changed = $point['city'] !== $baseline['city'];
-            return ['send' => $changed, 'point' => $point, 'reason' => $changed ? '中国境内登录城市发生变化，请确认本人操作' : '登录城市相同'];
+        $china = $point['country'] === 'CN';
+        if ($point['country'] === $baseline['country']
+            && ($china || isset($point['city_key']) || isset($baseline['city_key']))) {
+            $current = $point['city_key'] ?? ChinaCity::parent($point) ?? $point['city'] ?? null;
+            $previous = $baseline['city_key'] ?? ChinaCity::parent($baseline) ?? $baseline['city'] ?? null;
+            if (!is_string($current) || !is_string($previous) || $current === '' || $previous === '') {
+                return ['send' => true, 'point' => $point, 'reason' => '城市信息缺失，提醒确认'];
+            }
+            $changed = $current !== $previous || (!$china && IpLocation::distance($baseline, $point) >= 300);
+            $reason = $china ? '中国境内登录城市发生变化，请确认本人操作' : '登录地发生变化，请确认本人操作';
+            return ['send' => $changed, 'point' => $point, 'reason' => $changed ? $reason : '登录城市相同'];
         }
         $distance = IpLocation::distance($baseline, $point);
         $changed = $baseline['country'] !== $point['country'] || $distance >= 300;

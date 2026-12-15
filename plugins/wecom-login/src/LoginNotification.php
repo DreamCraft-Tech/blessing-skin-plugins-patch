@@ -31,10 +31,10 @@ final class LoginNotification
                 'ip' => $clean((string) $request->ip(), 45), 'user_agent' => $clean((string) $request->userAgent(), 96)];
             $done = false;
             // Best effort after the HTTP response; no queue worker is required.
-            app()->terminating(function () use ($uid, $binding, $message, &$done, $request): void {
+            app()->terminating(function () use ($uid, $binding, $message, &$done): void {
                 if ($done) {return;}
                 $done = true;
-                $this->deliver($uid, (int) $binding->id, $message, (string) $request->ip());
+                $this->deliver($uid, (int) $binding->id, $message, $message['ip']);
             });
         } catch (\Throwable) {
             $this->warn();

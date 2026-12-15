@@ -23,8 +23,8 @@
             <option value="relaxed" {{ notification_mode == 'relaxed' ? 'selected' : '' }}>宽松：登录地变化较大时推送</option>
             <option value="off" {{ notification_mode == 'off' ? 'selected' : '' }}>关闭：不接收登录通知</option>
           </select>
-          <small class="form-text text-muted">宽松模式在中国境内城市变化、跨国或境外距离变化达到 300 公里时提醒；首次登录及定位待确认时也会发送提醒。</small>
-          <small class="form-text text-muted">定位来源为本地城市库与 ipwho.is。在线校验使用本次登录 IP，结果缓存 24 小时。</small>
+          <small class="form-text text-muted">宽松模式在{% if not global_city %}中国境内{% endif %}城市变化、跨国或境外距离变化达到 300 公里时提醒。同城内切换已识别的街区或街道不会单独触发提醒。首次定位或定位待确认时也会提醒。</small>
+          <small class="form-text text-muted">定位来源为本地城市库与 ipwho.is。在线校验使用本次登录 IP，结果缓存 24 小时。{% if global_city %}站点还会将 IP 定位坐标发送至站长配置的地理编码服务，核对所属城市。{% endif %}</small>
           <small class="form-text text-muted"><a href="https://db-ip.com" target="_blank" rel="noopener noreferrer">IP Geolocation by DB-IP</a></small>
           {% if not geo_ready %}<small class="form-text text-warning">城市库待更新，宽松模式当前会在每次登录时发送提醒。</small>{% endif %}
         </div>

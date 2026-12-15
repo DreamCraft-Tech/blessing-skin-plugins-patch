@@ -36,9 +36,22 @@ class IpLocation
         try {
             $reader = new Reader($this->databasePath());
             try {$record = $reader->get($ip);} finally {$reader->close();}
-            $name = $record['city']['names']['zh-CN'] ?? $record['city']['names']['en'] ?? '';
-            return is_string($name) && trim($name) !== '' ? mb_substr(trim($name), 0, 96) : '未知城市';
+            $name = $this->localName($record);
+            $point = $this->point($record['country']['iso_code'] ?? null, $record['location']['latitude'] ?? null,
+                $record['location']['longitude'] ?? null, $name);
+            return ChinaCity::beijingLabel($point ?? []) ?? ($name ?: '未知城市');
         } catch (\Throwable) {return '未知城市';}
+    }
+
+    private function localName(?array $record): string
+    {
+        foreach (['zh-CN', 'en'] as $language) {
+            $name = $record['city']['names'][$language] ?? null;
+            if (is_string($name) && trim($name) !== '') {
+                return mb_substr(trim($name), 0, 96);
+            }
+        }
+        return '';
     }
 
     public static function distance(array $a, array $b): float
@@ -68,7 +81,7 @@ class IpLocation
         try {
             $reader = new Reader($this->databasePath());
             try {$raw = $reader->get($canonical);} finally {$reader->close();}
-            $local = $this->point($raw['country']['iso_code'] ?? null, $raw['location']['latitude'] ?? null, $raw['location']['longitude'] ?? null, $raw['city']['names']['zh-CN'] ?? $raw['city']['names']['en'] ?? null);
+            $local = $this->point($raw['country']['iso_code'] ?? null, $raw['location']['latitude'] ?? null, $raw['location']['longitude'] ?? null, $this->localName($raw));
             if (!$local) {return null;}
             $cached = DB::table(Installer::GEO_CACHE)->where('ip_hash', $key)->where('expires_at', '>', time())->first();
             if ($cached) {
@@ -94,14 +107,7 @@ class IpLocation
                 DB::table(Installer::GEO_CACHE)->where('expires_at', '<', time())->delete();
             }
             if (!$online || $online['country'] !== $local['country'] || self::distance($local, $online) > 200) {return null;}
-            if ($local['country'] === 'CN') {
-                $localEnglish = $raw['city']['names']['en'] ?? null;
-                if ($local['city'] === '' || !is_string($localEnglish) || $online['city'] === ''
-                    || mb_strtolower(trim($localEnglish)) !== mb_strtolower(trim($online['city']))) {return null;}
-            }
-            // Use one consistent local city name for comparison, after independent online verification.
-            $online['city'] = $local['city'];
-            return $online;
+            return app(CityResolver::class)->resolve($local, $online, $raw['city']['names']['en'] ?? null);
         } catch (\Throwable) {
             return null;
         }
